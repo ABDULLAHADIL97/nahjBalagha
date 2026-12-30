@@ -1,0 +1,28 @@
+{
+  "name": "درر نهج البلاغة",
+  "short_name": "درر نهج البلاغة",
+  "description": "نهج البلاغة كاملاً للإمام علي (عليه السلام) من مصادره الموثوقة (تحقيق صبحي الصالح) مع حكمة اليوم والمُرشد الذكي للحياة اليومية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF7F2",
+  "theme_color": "#FAF7F2",
+  "categories": ["books", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

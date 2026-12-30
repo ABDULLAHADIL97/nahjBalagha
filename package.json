@@ -1,0 +1,13 @@
+{
+  "name": "durar-nahj-al-balagha",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "درر نهج البلاغة — تطبيق ويب تقدمي (PWA) لنهج البلاغة كاملاً مع المُرشد الذكي",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

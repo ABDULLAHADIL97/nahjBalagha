@@ -1,0 +1,2054 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>درر نهج البلاغة — كلام الإمام علي (عليه السلام)</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F5B49'/%3E%3Cpolygon points='16,4 19.5,12.5 28,16 19.5,19.5 16,28 12.5,19.5 4,16 12.5,12.5' fill='none' stroke='%23E5C57B' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23E5C57B'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#FAF7F2" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="درر نهج البلاغة" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="description" content="درر نهج البلاغة: نهج البلاغة كاملاً للإمام علي (عليه السلام) من مصادره الموثوقة (تحقيق صبحي الصالح) بتصميم هادئ وخطوط واضحة ومُرشد ذكي للحياة اليومية." />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    /* =====================================================================
+       CLEAN, EFFORTLESS ARABIC TYPOGRAPHY (Modern Sans-Serif Primary + Optional Naskh)
+       Prioritizes crisp open-counter Arabic system fonts across iOS, macOS,
+       Android, Windows, and Linux — avoiding cramped Traditional Arabic fallbacks.
+       ===================================================================== */
+    .font-ui {
+      font-family: "Noto Sans Arabic", "SF Arabic", "IBM Plex Sans Arabic", "Tajawal", "Segoe UI", "Geeza Pro", "DejaVu Sans", system-ui, -apple-system, sans-serif;
+    }
+
+    .font-read-modern {
+      font-family: "Noto Sans Arabic", "SF Arabic", "IBM Plex Sans Arabic", "Segoe UI", "Geeza Pro", "DejaVu Sans", system-ui, -apple-system, sans-serif;
+    }
+
+    .font-read-naskh {
+      font-family: "Noto Naskh Arabic", "Amiri", "Geeza Pro", "Scheherazade New", "Noto Sans Arabic", Georgia, serif;
+    }
+
+    /* Editorial Paper Theme Tokens scoped to #app-shell (inspired directly by photo-1.jpg) */
+    #app-shell[data-theme="paper"] {
+      --bg-page: #FAF7F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F3EEE6;
+      --bg-pill: #ECE5DA;
+      --ink-primary: #1D1A16;
+      --ink-secondary: #5B534A;
+      --ink-muted: #8C8276;
+      --border-soft: rgba(29, 26, 22, 0.07);
+      --border-med: rgba(29, 26, 22, 0.13);
+      --accent-ink: #1D1A16;
+      --accent-ink-fg: #FAF7F2;
+      --accent-gold: #9A7026;
+      --accent-emerald: #1E5A47;
+      --accent-emerald-soft: rgba(30, 90, 71, 0.08);
+      --highlight-bg: #F6E9C8;
+      --highlight-ink: #261E12;
+      --shadow-card: 0 8px 28px -12px rgba(38, 30, 18, 0.07), 0 1px 2px rgba(38, 30, 18, 0.04);
+      --shadow-cover: 0 10px 24px -10px rgba(30, 23, 14, 0.22), 0 2px 5px rgba(30, 23, 14, 0.09);
+      --nav-bg: rgba(250, 247, 242, 0.90);
+    }
+
+    #app-shell[data-theme="sepia"] {
+      --bg-page: #F2E9D8;
+      --bg-surface: #FBF6EC;
+      --bg-subtle: #E8DCC7;
+      --bg-pill: #E0D2BA;
+      --ink-primary: #2A2117;
+      --ink-secondary: #5C4D3C;
+      --ink-muted: #82715D;
+      --border-soft: rgba(42, 33, 23, 0.09);
+      --border-med: rgba(42, 33, 23, 0.16);
+      --accent-ink: #2A2117;
+      --accent-ink-fg: #FBF6EC;
+      --accent-gold: #8A5E1A;
+      --accent-emerald: #1C5241;
+      --accent-emerald-soft: rgba(28, 82, 65, 0.09);
+      --highlight-bg: #EED9A4;
+      --highlight-ink: #2A2117;
+      --shadow-card: 0 8px 26px -12px rgba(52, 36, 16, 0.10), 0 1px 2px rgba(52, 36, 16, 0.05);
+      --shadow-cover: 0 10px 24px -10px rgba(42, 33, 23, 0.25), 0 2px 5px rgba(42, 33, 23, 0.12);
+      --nav-bg: rgba(242, 233, 216, 0.92);
+    }
+
+    #app-shell[data-theme="night"] {
+      --bg-page: #151412;
+      --bg-surface: #1E1C19;
+      --bg-subtle: #272420;
+      --bg-pill: #302C27;
+      --ink-primary: #F2ECE3;
+      --ink-secondary: #BEB5A8;
+      --ink-muted: #8D8377;
+      --border-soft: rgba(242, 236, 227, 0.08);
+      --border-med: rgba(242, 236, 227, 0.15);
+      --accent-ink: #EAE1D0;
+      --accent-ink-fg: #151412;
+      --accent-gold: #D4AA5A;
+      --accent-emerald: #63B599;
+      --accent-emerald-soft: rgba(99, 181, 153, 0.12);
+      --highlight-bg: rgba(212, 170, 90, 0.22);
+      --highlight-ink: #FBF6EC;
+      --shadow-card: 0 12px 30px -12px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.25);
+      --shadow-cover: 0 12px 26px -8px rgba(0, 0, 0, 0.52), 0 2px 5px rgba(0, 0, 0, 0.32);
+      --nav-bg: rgba(21, 20, 18, 0.90);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body { margin: 0; padding: 0; min-height: 100%; }
+
+    #app-shell {
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      min-height: 100vh;
+      transition: background-color 0.22s ease, color 0.22s ease;
+    }
+
+    .surface-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-card);
+    }
+
+    .ink-btn {
+      background-color: var(--accent-ink);
+      color: var(--accent-ink-fg);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .ink-btn:hover { opacity: 0.91; }
+    .ink-btn:active { transform: scale(0.985); }
+
+    /* Tactile minimalist book cover frame (matching photo-1.jpg clean covers) */
+    .book-cover-frame {
+      position: relative;
+      border-radius: 12px 5px 5px 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow-cover);
+      border: 1px solid var(--border-soft);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+    }
+    .book-cover-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(0,0,0,0.02) 0%, rgba(255,255,255,0.16) 4%, rgba(0,0,0,0) 11%, rgba(0,0,0,0.12) 97%, rgba(0,0,0,0.22) 100%);
+      pointer-events: none;
+    }
+    .book-card:hover .book-cover-frame {
+      transform: translateY(-3px);
+    }
+
+    .editorial-highlight {
+      background-color: var(--highlight-bg);
+      color: var(--highlight-ink);
+      padding: 0.06em 0.28em;
+      border-radius: 5px;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    .reading-prose {
+      line-height: 2.05;
+      letter-spacing: 0;
+    }
+    .reading-prose p {
+      margin: 0;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @keyframes fadeSoft {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade { animation: fadeSoft 0.22s ease-out forwards; }
+
+    #toast {
+      position: fixed;
+      bottom: 84px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      background: var(--accent-ink);
+      color: var(--accent-ink-fg);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 90;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.2);
+      white-space: nowrap;
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body class="font-ui antialiased m-0 p-0">
+  <div id="app-shell" data-theme="paper" class="pb-24 sm:pb-14">
+
+    <!-- ================= MINIMALIST TOP HEADER ================= -->
+    <header class="sticky top-0 z-30 backdrop-blur-md border-b" style="background: var(--nav-bg); border-color: var(--border-soft);">
+      <div class="max-w-3xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+        <button id="brand-home-btn" class="flex items-center gap-2.5 text-right shrink-0" type="button">
+          <span class="w-8 h-8 rounded-full flex items-center justify-center shrink-0" style="background: var(--accent-emerald-soft); color: var(--accent-emerald);">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polygon points="12,2 14.9,9.1 22,12 14.9,14.9 12,22 9.1,14.9 2,12 9.1,9.1" />
+              <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/>
+            </svg>
+          </span>
+          <span class="text-lg font-bold tracking-tight whitespace-nowrap" style="color: var(--ink-primary);">درر نهج البلاغة</span>
+        </button>
+
+        <!-- Clean 4-Tab Pill Navigation (Desktop) -->
+        <nav class="hidden sm:flex items-center gap-0.5 p-1 rounded-full shrink-0" style="background: var(--bg-subtle);" aria-label="التنقل الرئيسي">
+          <button data-nav="home" class="nav-pill px-4 py-1.5 rounded-full text-[13px] font-semibold whitespace-nowrap transition-all" type="button">الرئيسية</button>
+          <button data-nav="guide" class="nav-pill px-4 py-1.5 rounded-full text-[13px] font-semibold whitespace-nowrap transition-all" type="button">المُرشد</button>
+          <button data-nav="library" class="nav-pill px-4 py-1.5 rounded-full text-[13px] font-semibold whitespace-nowrap transition-all" type="button">الكتاب</button>
+          <button data-nav="saved" class="nav-pill px-4 py-1.5 rounded-full text-[13px] font-semibold whitespace-nowrap transition-all flex items-center gap-1.5" type="button">
+            <span>محفوظاتي</span>
+            <span id="nav-saved-badge-desktop" class="hidden px-1.5 py-0.5 text-[10px] rounded-full font-bold leading-none" style="background: var(--accent-gold); color: #fff;">0</span>
+          </button>
+        </nav>
+
+        <!-- Clean Header Controls (Optional PWA Install Pill + Theme Toggle) -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="pwa-install-btn" type="button" class="hidden h-9 px-3.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-opacity hover:opacity-85" style="background: var(--accent-emerald-soft); color: var(--accent-emerald);">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>تثبيت</span>
+          </button>
+          <button id="header-theme-btn" type="button" title="تبديل نمط القراءة" class="w-9 h-9 rounded-full flex items-center justify-center border transition-colors shrink-0 hover:opacity-80" style="border-color: var(--border-soft); background: var(--bg-surface); color: var(--ink-secondary);" aria-label="تبديل نمط القراءة">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= MAIN CONTAINER (Single Calm Editorial Column) ================= -->
+    <main class="max-w-3xl mx-auto px-5 pt-7 sm:pt-9">
+
+      <!-- ================= VIEW 1: HOME (الرئيسية — Clean 3-Block photo-1.jpg Rhythm) ================= -->
+      <section id="view-home" class="space-y-9 animate-fade">
+
+        <!-- Block 1: Quiet Greeting + Wisdom of the Day Hero Card -->
+        <div class="space-y-4">
+          <div class="flex items-baseline justify-between gap-3">
+            <div>
+              <h1 class="text-2xl sm:text-[28px] font-bold tracking-tight" style="color: var(--ink-primary);">حكمة اليوم</h1>
+              <p id="greeting-date" class="text-xs sm:text-[13px] mt-1" style="color: var(--ink-muted);"></p>
+            </div>
+            <button id="daily-refresh-btn" type="button" class="text-xs font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-full transition-colors hover:opacity-80" style="background: var(--bg-subtle); color: var(--ink-secondary);">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+              <span>حكمة أخرى</span>
+            </button>
+          </div>
+
+          <!-- Signature Elevated Editorial Card (modeled on photo-1.jpg!) -->
+          <article id="daily-wisdom-card" class="surface-card rounded-3xl p-5 sm:p-7 space-y-5">
+            <div class="flex flex-col sm:flex-row gap-5 sm:gap-6 items-start">
+              <!-- Clean Book Art Thumbnail -->
+              <div class="book-cover-frame w-20 h-28 sm:w-28 sm:h-40 shrink-0 hidden sm:block" style="background: #F6F0E4;">
+                <img id="daily-cover-img" alt="درر نهج البلاغة" class="w-full h-full object-cover" />
+              </div>
+
+              <!-- Crisp Easy-to-Read Wisdom -->
+              <div class="flex-1 min-w-0 space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span id="daily-theme-label" class="text-xs font-semibold px-2.5 py-1 rounded-full" style="background: var(--accent-emerald-soft); color: var(--accent-emerald);"></span>
+                  <div class="flex items-center gap-1">
+                    <button id="daily-copy-btn" type="button" title="نسخ مع المصدر" class="w-8 h-8 rounded-full flex items-center justify-center transition-colors hover:opacity-75" style="background: var(--bg-subtle); color: var(--ink-secondary);">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    </button>
+                    <button id="daily-save-btn" type="button" title="حفظ في المحفوظات" class="w-8 h-8 rounded-full flex items-center justify-center transition-colors hover:opacity-75" style="background: var(--bg-subtle); color: var(--ink-secondary);">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                    </button>
+                    <button id="daily-card-img-btn" type="button" title="بطاقة مشاركة" class="w-8 h-8 rounded-full flex items-center justify-center transition-colors hover:opacity-75" style="background: var(--bg-subtle); color: var(--ink-secondary);">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <blockquote id="daily-wisdom-text" class="reading-prose text-[19px] sm:text-[21px] font-medium" style="color: var(--ink-primary);"></blockquote>
+
+                <p id="daily-wisdom-source" class="text-xs" style="color: var(--ink-muted);"></p>
+              </div>
+            </div>
+
+            <!-- Single Clean Dark Ink CTA Pill (Signature photo-1.jpg "Continue Reading >" button) -->
+            <button id="daily-open-btn" type="button" class="ink-btn w-full py-3.5 px-5 rounded-full text-sm font-semibold flex items-center justify-between">
+              <span>اقرأ وتأمل الحكمة</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+          </article>
+        </div>
+
+        <!-- Block 2: Clean Smart Mood & Daily Need Bar ("كيف حالك اليوم؟") -->
+        <section class="space-y-4">
+          <div>
+            <h2 class="text-xl font-bold tracking-tight" style="color: var(--ink-primary);">بماذا تشعر اليوم؟</h2>
+            <p class="text-[13px] mt-1" style="color: var(--ink-muted);">اكتب ما في قلبك (مثلاً: أنا اليوم متعب، مهموم، مريض) أو اختر حالتك مباشرة</p>
+          </div>
+
+          <form id="home-smart-form" class="flex items-center gap-2">
+            <div class="relative flex-1">
+              <input
+                id="home-smart-input"
+                type="text"
+                autocomplete="off"
+                placeholder="أنا اليوم متعب، مهموم، مريض، قلق على رزقي..."
+                class="w-full h-12 pr-11 pl-10 rounded-2xl text-[15px] border outline-none transition-colors"
+                style="background: var(--bg-surface); border-color: var(--border-med); color: var(--ink-primary);"
+              />
+              <svg class="w-4 h-4 absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--ink-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <button id="home-smart-clear" type="button" class="hidden absolute left-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center text-xs" style="background: var(--bg-subtle); color: var(--ink-secondary);" aria-label="مسح">✕</button>
+            </div>
+            <button type="submit" class="ink-btn h-12 px-5 rounded-2xl text-sm font-semibold shrink-0">ابحث</button>
+          </form>
+
+          <!-- 6 Clean, Calm Quick Mood Pills + "All 16" link -->
+          <div id="home-quick-chips" class="flex flex-wrap items-center gap-2"></div>
+
+          <!-- Instant Smart Results Area (hidden until user searches or taps a mood) -->
+          <div id="home-smart-results-wrap" class="hidden pt-2 space-y-4">
+            <div id="home-smart-banner" class="rounded-2xl p-4 text-[14px] leading-relaxed" style="background: var(--accent-emerald-soft); color: var(--ink-primary);"></div>
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <div id="home-result-type-filters" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+              <span id="home-result-count" class="text-xs" style="color: var(--ink-muted);"></span>
+            </div>
+            <div id="home-smart-results-list" class="space-y-3"></div>
+            <div id="home-smart-more-wrap" class="hidden text-center pt-1">
+              <button id="home-smart-more-btn" type="button" class="px-5 py-2.5 rounded-full text-xs font-semibold border transition-colors" style="border-color: var(--border-med); background: var(--bg-surface); color: var(--ink-primary);">عرض المزيد</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Quiet "Continue Reading" Row (shown only if user has reading history) -->
+        <button id="continue-reading-wrap" type="button" class="hidden w-full surface-card rounded-2xl px-5 py-4 flex items-center justify-between gap-4 text-right hover:opacity-95 transition-opacity">
+          <div class="min-w-0">
+            <span class="text-[11px] font-semibold" style="color: var(--accent-gold);">أكمل من حيث توقفت</span>
+            <p id="continue-reading-title" class="text-[15px] font-semibold truncate mt-0.5" style="color: var(--ink-primary);"></p>
+          </div>
+          <span class="text-xs font-semibold px-3.5 py-2 rounded-full shrink-0" style="background: var(--bg-subtle); color: var(--ink-primary);">متابعة ‹</span>
+        </button>
+
+        <!-- Block 3: Clean 3-Book Shelf ("أبواب نهج البلاغة" — Exact photo-1.jpg clean artwork + text below!) -->
+        <section class="space-y-4">
+          <div class="flex items-baseline justify-between">
+            <div>
+              <h2 class="text-xl font-bold tracking-tight" style="color: var(--ink-primary);">أبواب نهج البلاغة</h2>
+              <p class="text-[13px] mt-0.5" style="color: var(--ink-muted);">الكتاب كاملاً بضبط الدكتور صبحي الصالح</p>
+            </div>
+            <button id="shelf-view-all-btn" type="button" class="text-xs font-semibold hover:underline" style="color: var(--ink-secondary);">عرض الكل</button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 sm:gap-6">
+            <!-- Cover 1: قصار الحكم -->
+            <button data-open-section="hikma" type="button" class="book-card text-right group focus:outline-none">
+              <div class="book-cover-frame aspect-[3/4] w-full mb-3" style="background: #F4EDE1;">
+                <img id="shelf-cover-sayings" alt="قصار الحكم" class="w-full h-full object-cover" />
+              </div>
+              <p class="font-bold text-sm sm:text-[15px] leading-snug" style="color: var(--ink-primary);">قصار الحكم</p>
+              <p class="text-xs mt-0.5" style="color: var(--ink-muted);">٤٨٠ حكمة</p>
+              <p id="prog-hikma-txt" class="text-[11px] mt-1 tabular-nums" style="color: var(--accent-emerald);"></p>
+            </button>
+
+            <!-- Cover 2: الكتب والرسائل -->
+            <button data-open-section="kitab" type="button" class="book-card text-right group focus:outline-none">
+              <div class="book-cover-frame aspect-[3/4] w-full mb-3" style="background: #F6F0E4;">
+                <svg viewBox="0 0 300 400" class="w-full h-full block" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="300" height="400" fill="#F6F0E4"/>
+                  <rect x="20" y="20" width="260" height="360" fill="none" stroke="#B89347" stroke-width="1.2" opacity="0.5"/>
+                  <rect x="27" y="27" width="246" height="346" fill="none" stroke="#1E5A47" stroke-width="0.7" opacity="0.35"/>
+                  <g transform="translate(150,192)">
+                    <ellipse cx="0" cy="66" rx="60" ry="11" fill="#2A2117" opacity="0.08"/>
+                    <rect x="-52" y="-30" width="104" height="80" rx="10" fill="#EBDDC3" stroke="#9A7026" stroke-width="1.3"/>
+                    <rect x="-62" y="-20" width="15" height="60" rx="7.5" fill="#DEC8A1" stroke="#9A7026" stroke-width="1.1"/>
+                    <rect x="47" y="-20" width="15" height="60" rx="7.5" fill="#DEC8A1" stroke="#9A7026" stroke-width="1.1"/>
+                    <rect x="-9" y="-30" width="18" height="80" fill="#1E5A47" opacity="0.88"/>
+                    <circle cx="0" cy="10" r="17" fill="#B68A38" stroke="#FAF7F2" stroke-width="1.5"/>
+                    <polygon points="0,-1 3.8,6.2 11,10 3.8,13.8 0,21 -3.8,13.8 -11,10 -3.8,6.2" fill="#FAF7F2" opacity="0.9"/>
+                  </g>
+                  <g transform="translate(155,245) rotate(-26)">
+                    <rect x="-62" y="-3.5" width="114" height="7" rx="3.5" fill="#7D5632"/>
+                    <polygon points="52,-3.5 74,0 52,3.5" fill="#C49A52"/>
+                  </g>
+                </svg>
+              </div>
+              <p class="font-bold text-sm sm:text-[15px] leading-snug" style="color: var(--ink-primary);">الكتب والرسائل</p>
+              <p class="text-xs mt-0.5" style="color: var(--ink-muted);">٧٩ كتاباً ووصية</p>
+              <p id="prog-kitab-txt" class="text-[11px] mt-1 tabular-nums" style="color: var(--accent-gold);"></p>
+            </button>
+
+            <!-- Cover 3: الخطب -->
+            <button data-open-section="khutba" type="button" class="book-card text-right group focus:outline-none">
+              <div class="book-cover-frame aspect-[3/4] w-full mb-3" style="background: #F4EDE1;">
+                <img id="shelf-cover-sermons" alt="الخطب الشريفة" class="w-full h-full object-cover" />
+              </div>
+              <p class="font-bold text-sm sm:text-[15px] leading-snug" style="color: var(--ink-primary);">الخطب الشريفة</p>
+              <p class="text-xs mt-0.5" style="color: var(--ink-muted);">٢٤١ خطبة</p>
+              <p id="prog-khutba-txt" class="text-[11px] mt-1 tabular-nums" style="color: var(--ink-secondary);"></p>
+            </button>
+          </div>
+        </section>
+
+      </section>
+
+      <!-- ================= VIEW 2: SMART GUIDE & 16 LIFE STATES (المُرشد) ================= -->
+      <section id="view-guide" class="hidden space-y-6 animate-fade">
+        <div class="space-y-4">
+          <div>
+            <h1 class="text-2xl sm:text-[28px] font-bold tracking-tight" style="color: var(--ink-primary);">المُرشد الذكي للحياة اليومية</h1>
+            <p class="text-sm mt-1" style="color: var(--ink-muted);">اختر حال قلبك أو اكتب ما يشغلك لتقرأ ما يوافقك من كلام الإمام علي (عليه السلام)</p>
+          </div>
+
+          <form id="guide-search-form" class="flex items-center gap-2">
+            <div class="relative flex-1">
+              <input id="guide-search-input" type="text" autocomplete="off" placeholder="اكتب شعورك أو سؤالك هنا..." class="w-full h-12 pr-11 pl-10 rounded-2xl text-[15px] border outline-none" style="background: var(--bg-surface); border-color: var(--border-med); color: var(--ink-primary);" />
+              <svg class="w-4 h-4 absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--ink-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <button id="guide-search-clear" type="button" class="hidden absolute left-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center text-xs" style="background: var(--bg-subtle); color: var(--ink-secondary);">✕</button>
+            </div>
+            <button type="submit" class="ink-btn h-12 px-5 rounded-2xl text-sm font-semibold shrink-0">ابحث</button>
+          </form>
+
+          <div id="guide-active-header" class="hidden space-y-3 pt-1">
+            <div id="guide-empathy-box" class="rounded-2xl p-4 sm:p-5" style="background: var(--accent-emerald-soft);"></div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div id="guide-type-filters" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+              <button id="guide-reset-btn" type="button" class="text-xs font-semibold hover:underline" style="color: var(--accent-gold);">كل الأحوال (١٦)</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="guide-results-container" class="hidden space-y-3"></div>
+        <div id="guide-results-more-wrap" class="hidden text-center">
+          <button id="guide-results-more-btn" type="button" class="px-6 py-2.5 rounded-full text-xs font-semibold border" style="border-color: var(--border-med); background: var(--bg-surface); color: var(--ink-primary);">عرض المزيد</button>
+        </div>
+
+        <div id="guide-all-states-wrap" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+      </section>
+
+      <!-- ================= VIEW 3: COMPLETE BOOK LIBRARY (الكتاب) ================= -->
+      <section id="view-library" class="hidden space-y-6 animate-fade">
+        <div class="space-y-4">
+          <div class="flex items-baseline justify-between gap-2">
+            <div>
+              <h1 class="text-2xl sm:text-[28px] font-bold tracking-tight" style="color: var(--ink-primary);">نهج البلاغة كاملاً</h1>
+              <p class="text-xs sm:text-[13px] mt-1" style="color: var(--ink-muted);">جمع السيد الشريف الرضي (ت ٤٠٦ هـ) • تحقيق الدكتور صبحي الصالح</p>
+            </div>
+            <span id="library-total-pill" class="text-xs font-semibold shrink-0" style="color: var(--ink-muted);"></span>
+          </div>
+
+          <!-- Clean Section Segmented Tabs -->
+          <div id="library-section-tabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
+            <button data-lib-sec="hikma" type="button" class="lib-sec-tab px-4 py-2 rounded-full text-[13px] font-semibold whitespace-nowrap transition-all">قصار الحكم (٤٨٠)</button>
+            <button data-lib-sec="kitab" type="button" class="lib-sec-tab px-4 py-2 rounded-full text-[13px] font-semibold whitespace-nowrap transition-all">الكتب والرسائل (٧٩)</button>
+            <button data-lib-sec="khutba" type="button" class="lib-sec-tab px-4 py-2 rounded-full text-[13px] font-semibold whitespace-nowrap transition-all">الخطب (٢٤١)</button>
+            <button data-lib-sec="ghareeb" type="button" class="lib-sec-tab px-4 py-2 rounded-full text-[13px] font-semibold whitespace-nowrap transition-all">غريب الكلام (٩)</button>
+            <button data-lib-sec="intro" type="button" class="lib-sec-tab px-4 py-2 rounded-full text-[13px] font-semibold whitespace-nowrap transition-all">المقدمة</button>
+          </div>
+
+          <!-- Clean Filter + Jump Row -->
+          <div class="flex items-center gap-2">
+            <div class="relative flex-1">
+              <input id="library-filter-input" type="text" autocomplete="off" placeholder="ابحث داخل هذا الباب..." class="w-full h-11 pr-10 pl-4 rounded-2xl text-sm border outline-none" style="background: var(--bg-surface); border-color: var(--border-med); color: var(--ink-primary);" />
+              <svg class="w-4 h-4 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" style="color: var(--ink-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </div>
+            <input id="library-jump-num" type="number" min="1" max="480" placeholder="رقم" class="w-20 h-11 px-2.5 rounded-2xl text-sm border outline-none text-center" style="background: var(--bg-surface); border-color: var(--border-med); color: var(--ink-primary);" />
+            <button id="library-jump-btn" type="button" class="ink-btn h-11 px-4 rounded-2xl text-xs font-semibold shrink-0">فتح</button>
+          </div>
+        </div>
+
+        <div id="library-items-list" class="space-y-3"></div>
+        <div id="library-load-more-wrap" class="hidden text-center pt-2">
+          <button id="library-load-more-btn" type="button" class="px-6 py-2.5 rounded-full text-xs font-semibold border" style="border-color: var(--border-med); background: var(--bg-surface); color: var(--ink-primary);">عرض المزيد</button>
+        </div>
+      </section>
+
+      <!-- ================= VIEW 4: SAVED (محفوظاتي) ================= -->
+      <section id="view-saved" class="hidden space-y-6 animate-fade">
+        <div class="flex items-baseline justify-between gap-2">
+          <div>
+            <h1 class="text-2xl sm:text-[28px] font-bold tracking-tight" style="color: var(--ink-primary);">محفوظاتي</h1>
+            <p class="text-xs sm:text-[13px] mt-1" style="color: var(--ink-muted);">الحكم والنصوص التي حفظتها وملاحظاتك الشخصية</p>
+          </div>
+          <span id="saved-count-pill" class="text-xs font-semibold" style="color: var(--ink-muted);"></span>
+        </div>
+
+        <div id="saved-items-list" class="space-y-3"></div>
+      </section>
+
+    </main>
+
+    <!-- ================= DISTRACTION-FREE READER (Modeled cleanly on photo-1.jpg right screen) ================= -->
+    <div id="reader-modal" class="hidden fixed inset-0 z-50 flex flex-col" style="background: var(--bg-page); color: var(--ink-primary);">
+      <!-- Minimalist Top Bar -->
+      <div class="shrink-0 border-b backdrop-blur-md" style="background: var(--nav-bg); border-color: var(--border-soft);">
+        <div class="max-w-2xl mx-auto px-5 h-14 flex items-center justify-between gap-2">
+          <button id="reader-close-btn" type="button" class="w-9 h-9 rounded-full flex items-center justify-center border hover:opacity-80" style="border-color: var(--border-soft); background: var(--bg-surface); color: var(--ink-primary);" aria-label="رجوع">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+
+          <div class="flex items-center gap-1.5">
+            <!-- Aa Reading Comfort Popover (Font Size + Font Style + Diacritics) -->
+            <div class="relative">
+              <button id="reader-aa-btn" type="button" class="h-9 px-3 rounded-full text-xs font-bold border hover:opacity-80" style="border-color: var(--border-soft); background: var(--bg-surface); color: var(--ink-primary);">Aa</button>
+              <div id="reader-aa-popover" class="hidden absolute left-0 mt-2 w-64 rounded-2xl p-4 surface-card z-20 space-y-3.5">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-semibold" style="color: var(--ink-secondary);">حجم الخط</span>
+                  <div class="flex items-center gap-1.5">
+                    <button id="font-dec-btn" type="button" class="w-8 h-8 rounded-full text-xs font-bold border" style="border-color: var(--border-med); background: var(--bg-subtle); color: var(--ink-primary);">أ-</button>
+                    <span id="font-size-readout" class="text-xs tabular-nums w-7 text-center" style="color: var(--ink-muted);">20</span>
+                    <button id="font-inc-btn" type="button" class="w-8 h-8 rounded-full text-xs font-bold border" style="border-color: var(--border-med); background: var(--bg-subtle); color: var(--ink-primary);">أ+</button>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between pt-2.5 border-t" style="border-color: var(--border-soft);">
+                  <span class="text-xs font-semibold" style="color: var(--ink-secondary);">نوع الخط</span>
+                  <div class="inline-flex p-0.5 rounded-full" style="background: var(--bg-subtle);">
+                    <button id="font-style-modern" type="button" class="px-2.5 py-1 rounded-full text-[11px] font-semibold">واضح</button>
+                    <button id="font-style-naskh" type="button" class="px-2.5 py-1 rounded-full text-[11px] font-semibold">نسخ</button>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between pt-2.5 border-t" style="border-color: var(--border-soft);">
+                  <span class="text-xs font-semibold" style="color: var(--ink-secondary);">التشكيل (الحركات)</span>
+                  <button id="reader-tashkeel-toggle" type="button" class="px-3 py-1 rounded-full text-[11px] font-semibold"></button>
+                </div>
+              </div>
+            </div>
+
+            <button id="reader-toc-btn" type="button" class="hidden w-9 h-9 rounded-full flex items-center justify-center border hover:opacity-80" style="border-color: var(--border-soft); background: var(--bg-surface); color: var(--ink-primary);" title="فهرس الفقرات">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+            </button>
+
+            <button id="reader-copy-btn" type="button" class="w-9 h-9 rounded-full flex items-center justify-center border hover:opacity-80" style="border-color: var(--border-soft); background: var(--bg-surface); color: var(--ink-primary);" title="نسخ مع المصدر">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            </button>
+
+            <button id="reader-bookmark-btn" type="button" class="w-9 h-9 rounded-full flex items-center justify-center border hover:opacity-80" style="border-color: var(--border-soft); background: var(--bg-surface); color: var(--ink-primary);" title="حفظ">
+              <svg id="reader-bookmark-icon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Optional TOC Drawer -->
+      <div id="reader-toc-panel" class="hidden border-b px-5 py-3" style="background: var(--bg-subtle); border-color: var(--border-soft);">
+        <div class="max-w-2xl mx-auto">
+          <p class="text-xs font-semibold mb-2" style="color: var(--ink-secondary);">فقرات هذا النص:</p>
+          <div id="reader-toc-links" class="flex flex-wrap gap-1.5"></div>
+        </div>
+      </div>
+
+      <!-- Airy Literary Page Body -->
+      <div id="reader-scroll-area" class="flex-1 overflow-y-auto px-6 sm:px-8 py-8 sm:py-12">
+        <div class="max-w-xl mx-auto space-y-7">
+          <div class="text-center space-y-2 pb-2">
+            <p id="reader-kicker" class="text-xs font-semibold tracking-wide" style="color: var(--ink-muted);"></p>
+            <h2 id="reader-title" class="text-2xl sm:text-[28px] font-bold leading-relaxed" style="color: var(--ink-primary);"></h2>
+            <div class="w-10 h-px mx-auto pt-2" style="border-bottom: 1px solid var(--border-med);"></div>
+          </div>
+
+          <div id="reader-content" class="reading-prose space-y-5" style="font-size: 20px; color: var(--ink-primary);"></div>
+
+          <!-- Clean Minimalist Source Citation -->
+          <div class="rounded-2xl p-4 border space-y-1" style="background: var(--bg-subtle); border-color: var(--border-soft);">
+            <p id="reader-source-full" class="text-xs font-semibold" style="color: var(--ink-primary);"></p>
+            <p class="text-[11px]" style="color: var(--ink-muted);">المصدر الموثوق: جمع السيد الشريف الرضي (ت ٤٠٦ هـ) • تحقيق الدكتور صبحي الصالح</p>
+          </div>
+
+          <!-- Subtle Action Row -->
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <button id="reader-share-card-btn" type="button" class="px-4 py-2 rounded-full text-xs font-semibold border hover:opacity-80" style="border-color: var(--border-med); background: var(--bg-surface); color: var(--ink-primary);">بطاقة للمشاركة</button>
+            <button id="reader-note-toggle-btn" type="button" class="px-4 py-2 rounded-full text-xs font-semibold hover:opacity-80" style="background: var(--bg-subtle); color: var(--ink-primary);">+ ملاحظتي الشخصية</button>
+          </div>
+
+          <div id="reader-note-box" class="hidden rounded-2xl p-4 surface-card space-y-2.5">
+            <textarea id="reader-note-input" rows="3" placeholder="دوّن تأملك أو ما لمس قلبك في هذا النص..." class="w-full rounded-xl p-3 text-sm border outline-none resize-none" style="background: var(--bg-subtle); border-color: var(--border-soft); color: var(--ink-primary);"></textarea>
+            <div class="flex justify-end">
+              <button id="reader-note-save-btn" type="button" class="ink-btn px-4 py-2 rounded-full text-xs font-semibold">حفظ الملاحظة</button>
+            </div>
+          </div>
+
+          <div class="h-10"></div>
+        </div>
+      </div>
+
+      <!-- Reader Bottom Footer (Progress + Exact photo-1.jpg 3-mode Reading Pill) -->
+      <div class="shrink-0 border-t px-5 py-3" style="background: var(--nav-bg); border-color: var(--border-soft);">
+        <div class="max-w-xl mx-auto space-y-2.5">
+          <div class="flex items-center gap-3">
+            <button id="reader-prev-btn" type="button" class="text-xs font-semibold px-2 py-1 hover:opacity-75 disabled:opacity-30" style="color: var(--ink-primary);">السابق</button>
+            <div class="flex-1 space-y-1">
+              <div class="h-1 rounded-full overflow-hidden" style="background: var(--bg-pill);">
+                <div id="reader-progress-bar" class="h-full rounded-full transition-all" style="width: 10%; background: var(--ink-primary);"></div>
+              </div>
+              <div class="flex justify-between text-[11px] tabular-nums" style="color: var(--ink-muted);">
+                <span id="reader-pos-label"></span>
+                <span id="reader-percent-label"></span>
+              </div>
+            </div>
+            <button id="reader-next-btn" type="button" class="text-xs font-semibold px-2 py-1 hover:opacity-75 disabled:opacity-30" style="color: var(--ink-primary);">التالي</button>
+          </div>
+
+          <div class="flex justify-center">
+            <div class="inline-flex items-center gap-1 p-1 rounded-full" style="background: var(--bg-subtle);">
+              <button data-set-theme="paper" type="button" class="theme-mode-btn px-4 py-1.5 rounded-full text-xs font-semibold transition-all">ورقي</button>
+              <button data-set-theme="sepia" type="button" class="theme-mode-btn px-4 py-1.5 rounded-full text-xs font-semibold transition-all">دافئ</button>
+              <button data-set-theme="night" type="button" class="theme-mode-btn px-4 py-1.5 rounded-full text-xs font-semibold transition-all">ليلي</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= SHAREABLE QUOTE CARD MODAL ================= -->
+    <div id="card-modal" class="hidden fixed inset-0 z-60 flex items-center justify-center p-4" style="background: rgba(15, 12, 9, 0.6); backdrop-filter: blur(6px);">
+      <div class="surface-card rounded-3xl max-w-md w-full p-5 space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="text-base font-bold" style="color: var(--ink-primary);">بطاقة للمشاركة</h3>
+          <button id="card-modal-close" type="button" class="w-8 h-8 rounded-full flex items-center justify-center text-xs" style="background: var(--bg-subtle); color: var(--ink-secondary);">✕</button>
+        </div>
+        <div class="rounded-2xl overflow-hidden border" style="border-color: var(--border-soft);">
+          <canvas id="share-canvas" width="900" height="1125" class="w-full h-auto block"></canvas>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button id="card-download-btn" type="button" class="ink-btn flex-1 py-3 rounded-full text-xs sm:text-sm font-semibold">حفظ الصورة</button>
+          <button id="card-copy-text-btn" type="button" class="px-4 py-3 rounded-full text-xs font-semibold border" style="border-color: var(--border-med); background: var(--bg-surface); color: var(--ink-primary);">نسخ النص</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PWA INSTALL GUIDE MODAL (iOS Safari / Manual Fallback) ================= -->
+    <div id="pwa-modal" class="hidden fixed inset-0 z-60 flex items-center justify-center p-4" style="background: rgba(15, 12, 9, 0.58); backdrop-filter: blur(6px);">
+      <div class="surface-card rounded-3xl max-w-sm w-full p-6 space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="text-base font-bold" style="color: var(--ink-primary);">تثبيت «درر نهج البلاغة» على هاتفك</h3>
+          <button id="pwa-modal-close" type="button" class="w-8 h-8 rounded-full flex items-center justify-center text-xs" style="background: var(--bg-subtle); color: var(--ink-secondary);">✕</button>
+        </div>
+        <p class="text-xs leading-relaxed" style="color: var(--ink-secondary);">يمكنك تثبيت التطبيق كأيقونة على شاشتك الرئيسية ليعمل بملء الشاشة وبدون إنترنت:</p>
+        <div class="space-y-2.5 text-xs leading-relaxed" style="color: var(--ink-primary);">
+          <div class="rounded-2xl p-3.5" style="background: var(--bg-subtle);">
+            <p class="font-bold mb-1" style="color: var(--accent-emerald);">على الآيفون (Safari):</p>
+            <p>١. اضغط زر <strong>المشاركة</strong> (المربع مع السهم للأعلى) أسفل الشاشة.</p>
+            <p>٢. اختر <strong>«إضافة إلى الشاشة الرئيسية»</strong> ثم <strong>«إضافة»</strong>.</p>
+          </div>
+          <div class="rounded-2xl p-3.5" style="background: var(--bg-subtle);">
+            <p class="font-bold mb-1" style="color: var(--accent-gold);">على الأندرويد (Chrome):</p>
+            <p>١. اضغط قائمة المتصفح (⋮) أعلى الشاشة.</p>
+            <p>٢. اختر <strong>«تثبيت التطبيق»</strong> أو <strong>«الإضافة إلى الشاشة الرئيسية»</strong>.</p>
+          </div>
+        </div>
+        <button id="pwa-modal-ok" type="button" class="ink-btn w-full py-3 rounded-full text-xs font-semibold">حسناً</button>
+      </div>
+    </div>
+
+    <!-- ================= CLEAN MOBILE BOTTOM NAVIGATION BAR ================= -->
+    <nav class="sm:hidden fixed bottom-0 inset-x-0 z-40 border-t backdrop-blur-md" style="background: var(--nav-bg); border-color: var(--border-soft); padding-bottom: env(safe-area-inset-bottom);">
+      <div class="max-w-md mx-auto grid grid-cols-4 h-16 px-2">
+        <button data-nav="home" type="button" class="mob-nav-btn flex flex-col items-center justify-center gap-1 text-[11px]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>الرئيسية</span>
+        </button>
+        <button data-nav="guide" type="button" class="mob-nav-btn flex flex-col items-center justify-center gap-1 text-[11px]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          <span>المُرشد</span>
+        </button>
+        <button data-nav="library" type="button" class="mob-nav-btn flex flex-col items-center justify-center gap-1 text-[11px]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>الكتاب</span>
+        </button>
+        <button data-nav="saved" type="button" class="mob-nav-btn relative flex flex-col items-center justify-center gap-1 text-[11px]">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>محفوظاتي</span>
+          <span id="nav-saved-badge-mob" class="hidden absolute top-2 left-5 px-1.5 text-[9px] rounded-full font-bold" style="background: var(--accent-gold); color: #fff;">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <!-- Embedded Verified Dataset & Cover Art -->
+  <script id="nahj-data" type="application/json">/*__NAHJ_DATA__*/</script>
+  <script id="covers-data" type="application/json">/*__COVERS_DATA__*/</script>
+
+  <script>
+  (() => {
+    "use strict";
+
+    // =========================================================================
+    // 1. LOAD VERIFIED DATASET & COVERS
+    // =========================================================================
+    const DATA = JSON.parse(document.getElementById("nahj-data").textContent);
+    const COVERS = JSON.parse(document.getElementById("covers-data").textContent);
+    const ITEMS = DATA.items;
+    const ITEM_BY_ID = new Map(ITEMS.map((it, idx) => [it.id, { ...it, _idx: idx }]));
+
+    // =========================================================================
+    // 2. ARABIC MORPHOLOGICAL NORMALIZATION & CLEAN DISPLAY HELPERS
+    // =========================================================================
+    const DIACRITICS_RE = /[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g;
+    const stripDiacritics = (s) => (s || "").replace(DIACRITICS_RE, "");
+
+    function normalizeAr(s) {
+      return stripDiacritics(s)
+        .replace(/[أإآٱ]/g, "ا")
+        .replace(/ة/g, "ه")
+        .replace(/[ىئ]/g, "ي")
+        .replace(/ؤ/g, "و")
+        .replace(/[^\u0621-\u064A0-9\s]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function stemArWord(w) {
+      if (w.length <= 3) return w;
+      let s = w;
+      for (const p of ["وال", "بال", "كال", "فال", "لل", "ال", "و", "ف", "ب", "ل", "ك"]) {
+        if (s.startsWith(p) && s.length - p.length >= 3) { s = s.slice(p.length); break; }
+      }
+      for (const sf of ["ون", "ين", "ات", "ان", "هم", "هن", "كم", "نا", "ها", "يه", "تي", "ني", "ه", "ي", "ك"]) {
+        if (s.endsWith(sf) && s.length - sf.length >= 3) { s = s.slice(0, -sf.length); break; }
+      }
+      return s;
+    }
+
+    // Strip repetitive "و قال (عليه السلام)" lead-in on list/card previews for effortless scanning
+    // (Full verbatim text is always preserved inside the Reader!)
+    function cleanPreviewText(rawText, isHikma) {
+      let t = formatDisplayText(rawText).replace(/\s+/g, " ").trim();
+      if (isHikma) {
+        t = t.replace(/^(?:و\s*)?(?:قال|كان|و\s*كان)\s*\(عليه السلام\)\s*(?:يقول\s*)?[:؛،\-]?\s*/u, "").trim();
+      }
+      return t;
+    }
+
+    const STOP_WORDS = new Set([
+      "انا", "اليوم", "اني", "احس", "اشعر", "عندي", "لدي", "اريد", "ابحث",
+      "عن", "في", "من", "الي", "علي", "هذا", "هذه", "شيء", "شنو", "شلون", "حيل",
+      "جدا", "كثير", "كثيرا", "بعض", "كل", "ما", "لا", "لم", "لن", "هو", "هي",
+      "هم", "انت", "نحن", "مع", "عند", "كان", "تكون", "يكون", "اكون", "كيف", "لماذا",
+      "حكم", "حكمه", "كلام", "الامام", "نهج", "البلاغه", "اللي", "الذي", "التي",
+      "فد", "بيه", "مالي", "ماكو", "وايد", "مرة", "اوي", "قوي", "شويه", "دا", "عم",
+    ]);
+
+    const SEARCH_INDEX = ITEMS.map((it) => {
+      const plainTitle = normalizeAr(it.title);
+      const plainText = normalizeAr(it.text);
+      const words = plainText.split(" ").filter((w) => w.length >= 2);
+      return {
+        id: it.id,
+        type: it.type,
+        num: it.num,
+        plainTitle,
+        plainText,
+        wordSet: new Set(words),
+        stemSet: new Set(words.map(stemArWord)),
+      };
+    });
+
+    // =========================================================================
+    // 3. 16 CURATED DAILY-LIFE STATES & SEMANTIC GRAPH
+    // =========================================================================
+    const LIFE_STATES = [
+      {
+        id: "tired",
+        title: "للمتعب والمرهق",
+        shortLabel: "متعب اليوم",
+        subtitle: "استراحة القلب وتجديد الهمّة حين تثقل الأيام",
+        empathy: "حين يتعب الجسد أو يملّ القلب، يرشدك الإمام علي (عليه السلام) برفقٍ إلى استراحة النفس وعدم إكراه القلب، وتقسيم الوقت بين العمل والعبادة والراحة المباحة.",
+        triggers: ["متعب", "تعبان", "تعب", "مرهق", "ارهاق", "ملل", "مليت", "سئمت", "زهقان", "ضايق", "مجهد", "مالي خلق", "ما بيه حيل", "فتور", "طاقة", "استراحة", "راحة", "تعبان نفسيا", "نصب", "كلل", "استجمام"],
+        classicalTerms: ["تمل", "ملل", "اقبالا", "ادبارا", "طرائف", "راحه", "نصب", "تعب", "يومان", "ساعات", "اصبر", "القلوب", "الابدان", "مشقه", "فرجه", "رخاء"],
+        anchors: ["hikma-197", "hikma-193", "hikma-312", "hikma-390", "hikma-351", "hikma-267", "hikma-396", "hikma-4", "hikma-72", "hikma-217", "hikma-273", "hikma-91"],
+      },
+      {
+        id: "worried",
+        title: "للمهموم والمكروب",
+        shortLabel: "مهموم",
+        subtitle: "تفريج الكرب وتبديد القلق واليقين بقرب الفرج",
+        empathy: "عندما تشتدّ الحلقات ويضيق الصدر، يذكّرك أمير المؤمنين (عليه السلام) بأن الفرج عند تناهي الشدة، وألّا تحمل همّ غدٍ لم يأتِ على يومك الذي أنت فيه.",
+        triggers: ["مهموم", "هم", "هموم", "غم", "مكروب", "كرب", "ضايق صدري", "مخنوق", "مقهور", "ضيق", "قلق", "قلقان", "شدة", "بلاء", "فرج", "مخرج", "خوف", "توتر", "خايف", "متضايق", "اكتئاب", "ضغط"],
+        classicalTerms: ["هم", "غم", "كرب", "مكروب", "فرجه", "فرج", "رخاء", "ضيق", "تضايق", "شده", "بلاء", "مخرج", "عسر", "يسر", "يفرج", "الدعاء", "الرجاء"],
+        anchors: ["hikma-351", "hikma-267", "hikma-379", "hikma-175", "hikma-146", "hikma-396", "hikma-24", "hikma-135", "hikma-435", "hikma-333", "hikma-387", "kitab-31"],
+      },
+      {
+        id: "sick",
+        title: "للمريض والمتألم",
+        shortLabel: "مريض",
+        subtitle: "مواساة للمبتلى بالمرض وبشارة بحطّ السيئات",
+        empathy: "واسى الإمام علي (عليه السلام) أصحابه عند المرض ببشارة أن السقم يحتّ السيئات حتّ الأوراق، وذكّر بأن الصدقة دواء منجح، وصحة البدن من تقوى القلب.",
+        triggers: ["مريض", "مرض", "وجع", "الم", "اتالم", "سقم", "سقيم", "تعبان جسميا", "عافية", "شفاء", "مستشفى", "دواء", "علة", "علاج", "صحة", "مبتلى", "حمى", "عملية", "طبيب"],
+        classicalTerms: ["مرض", "سقم", "عافيه", "دواء", "داء", "شفاء", "علل", "صحه", "البدن", "الصدقه", "سيئاتك", "شكواك", "معافي", "بلاء"],
+        anchors: ["hikma-42", "hikma-7", "hikma-388", "hikma-387", "hikma-146", "hikma-256", "hikma-426", "hikma-419", "hikma-299", "hikma-351", "hikma-131"],
+      },
+      {
+        id: "grief",
+        title: "للحزين والفاقد",
+        shortLabel: "حزين",
+        subtitle: "الصبر الجميل عند المصيبة وسلوى القلب المكسور",
+        empathy: "الحزن رحمة فطرية في القلب، ولكن الصبر الجميل والرضا بقضاء الله يرفعان مقام العبد ويجعلان له في الله من كل مصيبة خلفاً.",
+        triggers: ["حزين", "حزن", "زعلان", "فقد", "وفاة", "موت", "ميت", "عزاء", "مصيبة", "مكسور", "بكاء", "دموع", "فراق", "احزان", "اسى", "قلب مكسور", "مات"],
+        classicalTerms: ["حزن", "مصيبه", "عزي", "ميت", "صبر", "جزع", "فقد", "اسف", "مصاب", "قضاء", "خلف", "عوض"],
+        anchors: ["hikma-291", "hikma-357", "hikma-144", "hikma-292", "hikma-414", "hikma-349", "hikma-228", "hikma-439", "hikma-448", "hikma-31"],
+      },
+      {
+        id: "rizq",
+        title: "للرزق والقناعة",
+        shortLabel: "الرزق",
+        subtitle: "طمأنينة القلب بأن الرزق مقسوم والغنى في القناعة",
+        empathy: "الرزق رزقان: رزق تطلبه ورزق يطلبك، وأغنى الكنوز القناعة، وأجمل زينة للفقر العفاف.",
+        triggers: ["رزق", "رزقي", "فلوس", "مال", "فقر", "فقير", "ديون", "دين", "شغل", "وظيفة", "عمل", "غنى", "قناعة", "طمع", "محتاج", "ضيق الرزق", "معيشة", "تجارة"],
+        classicalTerms: ["رزق", "فقر", "غني", "قناعه", "طمع", "مال", "اجله", "عفاف", "الصدقه", "املاق", "تاجروا", "مقسوم"],
+        anchors: ["hikma-379", "hikma-356", "hikma-431", "hikma-267", "hikma-57", "hikma-68", "hikma-137", "hikma-258", "hikma-371", "hikma-2", "hikma-349", "hikma-273"],
+      },
+      {
+        id: "anger",
+        title: "للغاضب والمنفعل",
+        shortLabel: "غاضب",
+        subtitle: "كظم الغيظ وفضيلة الحلم والعفو عند المقدرة",
+        empathy: "الحدّة ضرب من الجنون يعقبها الندم، والحلم غطاء ساتر، والعفو زكاة الظفر.",
+        triggers: ["غضب", "غاضب", "معصب", "عصبي", "عصبية", "غيظ", "انفعال", "منفعل", "مستفز", "انتقام", "حلم", "عفو", "تسامح", "حدة", "نرفزة", "زعل"],
+        classicalTerms: ["غضب", "غيظ", "حلم", "عفو", "حده", "جنون", "ندم", "سفيه", "انتقام", "ظفر", "رفق"],
+        anchors: ["hikma-194", "hikma-255", "hikma-211", "hikma-424", "hikma-6", "hikma-94", "hikma-480", "kitab-53"],
+      },
+      {
+        id: "confused",
+        title: "للمحتار في قرار",
+        shortLabel: "محتار",
+        subtitle: "الاستشارة والتفكّر والتأنّي وبصيرة العقل",
+        empathy: "الاستشارة عين الهداية، والفكر مرآة صافية، ومن شاور الرجال شاركها في عقولها.",
+        triggers: ["محتار", "حيرة", "تردد", "قرار", "ضايع", "تائه", "مشورة", "استشارة", "تفكير", "راي", "عقل", "تدبير", "اختيار", "ما اعرف شنو اسوي", "ضائع"],
+        classicalTerms: ["استشاره", "شاور", "مشاوره", "راي", "تدبير", "فكر", "عقل", "بصيره", "هدايه", "استبد", "تاني", "فرصه"],
+        anchors: ["hikma-161", "hikma-54", "hikma-211", "hikma-113", "hikma-5", "hikma-365", "hikma-21", "hikma-175", "hikma-459", "kitab-31"],
+      },
+      {
+        id: "wronged",
+        title: "للمظلوم ومن أُذي",
+        shortLabel: "مظلوم",
+        subtitle: "عاقبة الظلم وعدل الله والسموّ على الأذى",
+        empathy: "يوم العدل على الظالم أشدّ من يوم الجور على المظلوم، والاحتمال قبر العيوب.",
+        triggers: ["مظلوم", "ظلم", "اذى", "غدر", "خيانة", "طعنة", "ناس", "حسد", "حسود", "عدو", "خصم", "عدل", "انصاف", "قهر", "نفاق", "كذب"],
+        classicalTerms: ["ظلم", "مظلوم", "ظالم", "عدل", "جور", "غدر", "احتمال", "حسد", "احسان", "انصاف", "بغي"],
+        anchors: ["hikma-341", "hikma-211", "hikma-6", "hikma-231", "hikma-437", "hikma-349", "hikma-256", "hikma-10", "hikma-224", "kitab-53"],
+      },
+      {
+        id: "repentance",
+        title: "للمذنب والتائب",
+        shortLabel: "توبة",
+        subtitle: "سعة رحمة الله وعدم القنوط وحقيقة الاستغفار",
+        empathy: "عجب الإمام (عليه السلام) ممن يقنط ومعه الاستغفار، فباب التوبة مفتوح أبداً لمن صدق ندمه.",
+        triggers: ["ذنب", "ذنوب", "معصية", "توبة", "تائب", "استغفار", "ندم", "ندمان", "قنوط", "ياس", "رحمة", "مغفرة", "خطا", "زلل", "مذنب"],
+        classicalTerms: ["استغفار", "توبه", "ذنب", "ذنوب", "يقنط", "رحمه", "ندم", "سيئه", "معصيه", "مغفره", "امانان"],
+        anchors: ["hikma-87", "hikma-417", "hikma-135", "hikma-90", "hikma-46", "hikma-88", "hikma-435", "hikma-477", "hikma-82", "hikma-299", "hikma-150"],
+      },
+      {
+        id: "knowledge",
+        title: "لطالب العلم والحكمة",
+        shortLabel: "العلم",
+        subtitle: "شرف العلم والعمل به والأدب وتزكية العقل",
+        empathy: "العلم وراثة كريمة وهو يحرسك بينما أنت تحرس المال، وقيمة كل امرئ ما يحسنه.",
+        triggers: ["علم", "تعلم", "دراسة", "طالب", "امتحان", "نجاح", "حكمة", "قراءة", "كتاب", "فكر", "ادب", "معرفة", "جهل", "استاذ", "تطوير"],
+        classicalTerms: ["علم", "عالم", "متعلم", "حكمه", "ادب", "فكر", "عقل", "جهل", "يحسنه", "وراثه", "يحرسك"],
+        anchors: ["hikma-147", "hikma-5", "hikma-81", "hikma-54", "hikma-320", "hikma-98", "hikma-372", "hikma-478", "hikma-107", "hikma-365", "hikma-113"],
+      },
+      {
+        id: "ethics",
+        title: "للأخلاق وحسن الصحبة",
+        shortLabel: "الأخلاق",
+        subtitle: "اختيار الأصدقاء وحفظ اللسان والتواضع والوفاء",
+        empathy: "خالطوا الناس مخالطة إن متم معها بكوا عليكم وإن عشتم حنّوا إليكم.",
+        triggers: ["اخلاق", "صديق", "صداقة", "اخوة", "صحبة", "لسان", "تواضع", "كبر", "صدق", "امانة", "وفاء", "وحدة", "وحيد", "علاقات", "معاملة"],
+        classicalTerms: ["اخوان", "صديق", "خالطوا", "بشاشه", "لسان", "تواضع", "خلق", "سرك", "مكرمه", "وفاء", "تكلف"],
+        anchors: ["hikma-10", "hikma-6", "hikma-392", "hikma-479", "hikma-480", "hikma-113", "hikma-218", "hikma-12", "hikma-15", "kitab-31"],
+      },
+      {
+        id: "family",
+        title: "للأسرة والوالدين",
+        shortLabel: "الأسرة",
+        subtitle: "حقوق الوالدين والأبناء والتربية وصلة الرحم",
+        empathy: "جعل الإمام (عليه السلام) في وصيته لابنه الحسن (عليه السلام) دستوراً خالداً في التربية والرحمة.",
+        triggers: ["اسرة", "عائلة", "اهل", "والدين", "امي", "ابي", "ولدي", "اولاد", "ابناء", "تربية", "زوج", "زوجة", "زواج", "رحم", "صلة الرحم", "بيت"],
+        classicalTerms: ["الوالد", "الولد", "اهلك", "ولدك", "الرحم", "امراه", "التبعل", "الحسن", "وصيه", "الابناء"],
+        anchors: ["kitab-31", "hikma-399", "hikma-352", "hikma-416", "hikma-136", "hikma-102", "hikma-291"],
+      },
+      {
+        id: "worship",
+        title: "للدعاء والعبادة",
+        shortLabel: "الدعاء",
+        subtitle: "الإخلاص وحلاوة المناجاة والصلاة وصفات المتقين",
+        empathy: "الصلاة قربان كل تقي، ومن أُعطي الدعاء لم يُحرم الإجابة.",
+        triggers: ["دعاء", "مناجاة", "صلاة", "عبادة", "تقوى", "ايمان", "خشوع", "ذكر", "صيام", "رمضان", "قران", "قلب", "قرب من الله", "روحانية"],
+        classicalTerms: ["دعاء", "صلاه", "تقوي", "عباده", "ايمان", "اجابه", "قربان", "متقين", "خشوع", "صيام"],
+        anchors: ["hikma-135", "hikma-435", "hikma-136", "hikma-237", "hikma-31", "hikma-104", "hikma-276", "khutba-193", "hikma-77"],
+      },
+      {
+        id: "detachment",
+        title: "للزهد والسكينة",
+        shortLabel: "السكينة",
+        subtitle: "التحرر من التعلّق المرهق بالدنيا وراحة البال",
+        empathy: "الزهد كله بين كلمتين: ألا تأسى على ما فاتك ولا تفرح فرح البطر بما آتاك.",
+        triggers: ["زهد", "دنيا", "سكينة", "طمانينة", "سلام داخلي", "تعلق", "راحة البال", "بساطة", "تامل", "معنى الحياة", "فراغ"],
+        classicalTerms: ["زهد", "الدنيا", "تاسوا", "طمانينه", "قناعه", "ورع", "عاجلها", "آجلها", "غرور", "المؤمن"],
+        anchors: ["hikma-439", "hikma-4", "hikma-131", "hikma-432", "hikma-367", "hikma-384", "hikma-9", "hikma-191", "hikma-430", "khutba-111"],
+      },
+      {
+        id: "leadership",
+        title: "للعمل والقيادة",
+        shortLabel: "العمل",
+        subtitle: "الأمانة والعدل وإتقان المسؤولية وعهد الأشتر",
+        empathy: "عهد الإمام علي (عليه السلام) لمالك الأشتر من أعظم الوثائق الإنسانية في العدل والقيادة والرحمة.",
+        triggers: ["قيادة", "مسؤولية", "ادارة", "مدير", "وظيفة", "عمل", "امانة", "اتقان", "عدل", "حكم", "رئيس", "تخطيط", "نجاح مهني", "مشروع"],
+        classicalTerms: ["عدل", "رعيه", "امانه", "العمل", "الاشتر", "الوالي", "انصاف", "فرصه", "تقوي", "مصلحه"],
+        anchors: ["kitab-53", "hikma-21", "hikma-73", "hikma-23", "hikma-437", "hikma-231", "hikma-372", "kitab-5", "kitab-45"],
+      },
+      {
+        id: "gratitude",
+        title: "للشكر وتجديد الأمل",
+        shortLabel: "الشكر",
+        subtitle: "استدامة النعم والرضا وحسن الظن بالله",
+        empathy: "ما كان الله ليفتح على عبد باب الشكر ويغلق عنه باب الزيادة، ونعم القرين الرضا.",
+        triggers: ["شكر", "الحمد لله", "نعمة", "رضا", "سعادة", "امل", "تفاؤل", "فرح", "رجاء", "خير", "ايجابية", "حسن الظن", "بركة"],
+        classicalTerms: ["شكر", "نعمه", "زياده", "الرضي", "خير", "فرح", "فال", "رجاء", "الحمد", "ممنون"],
+        anchors: ["hikma-435", "hikma-135", "hikma-4", "hikma-68", "hikma-358", "hikma-13", "hikma-94", "hikma-400", "hikma-21", "hikma-24"],
+      },
+    ];
+
+    const DAILY_POOL = [
+      { id: "hikma-351", theme: "الأمل وقرب الفرج" },
+      { id: "hikma-197", theme: "راحة القلب وتجديد الهمة" },
+      { id: "hikma-4",   theme: "موازين القوة والسكينة" },
+      { id: "hikma-267", theme: "الطمأنينة وترك القلق" },
+      { id: "hikma-135", theme: "أبواب العطاء الأربعة" },
+      { id: "hikma-5",   theme: "شرف العلم والأدب" },
+      { id: "hikma-10",  theme: "جمال المعاشرة والأخلاق" },
+      { id: "hikma-21",  theme: "اغتنام فرص الخير" },
+      { id: "hikma-87",  theme: "الأمل برحمة الله" },
+      { id: "hikma-193", theme: "الرفق بالنفس والقلب" },
+      { id: "hikma-390", theme: "توازن الحياة اليومية" },
+      { id: "hikma-396", theme: "حكمة تقلّب الأيام" },
+      { id: "hikma-435", theme: "مفاتيح الزيادة والرحمة" },
+      { id: "hikma-439", theme: "جوهر الزهد والسكينة" },
+      { id: "hikma-54",  theme: "ثروة العقل والمشورة" },
+      { id: "hikma-57",  theme: "كنز القناعة" },
+      { id: "hikma-68",  theme: "زينة الفقر والغنى" },
+      { id: "hikma-146", theme: "حصون الإيمان والدعاء" },
+      { id: "hikma-175", theme: "الشجاعة وتجاوز الخوف" },
+      { id: "hikma-194", theme: "الحلم وكظم الغيظ" },
+      { id: "hikma-211", theme: "مكارم الأخلاق" },
+      { id: "hikma-217", theme: "معادن الرجال في الشدائد" },
+      { id: "hikma-256", theme: "صحة الجسد وسلامة الصدر" },
+      { id: "hikma-341", theme: "ميزان العدل الإلهي" },
+      { id: "hikma-349", theme: "صلاح النفس والرضا" },
+      { id: "hikma-356", theme: "اليقين بالرزق" },
+      { id: "hikma-365", theme: "صفاء الفكر والاعتبار" },
+      { id: "hikma-371", theme: "درر التقوى والقناعة" },
+      { id: "hikma-379", theme: "اليقين بالرزق وترك الهم" },
+      { id: "hikma-388", theme: "صحة البدن وتقوى القلب" },
+      { id: "hikma-392", theme: "قيمة الكلمة والبيان" },
+      { id: "hikma-424", theme: "سلاح العقل وغطاء الحلم" },
+      { id: "hikma-6",   theme: "كتمان السر والبشاشة" },
+      { id: "hikma-7",   theme: "أثر الصدقة والعمل" },
+      { id: "hikma-24",  theme: "إغاثة الملهوف والمكروب" },
+      { id: "hikma-42",  theme: "مواساة المريض والمبتلى" },
+      { id: "hikma-46",  theme: "التواضع ومحاسبة النفس" },
+      { id: "hikma-82",  theme: "خمس وصايا ذهبية" },
+      { id: "hikma-90",  theme: "سعة رحمة الله" },
+      { id: "hikma-113", theme: "جوامع العقل والتدبير" },
+      { id: "hikma-144", theme: "الصبر على قدر المصيبة" },
+      { id: "hikma-255", theme: "تجنب الغضب والحدّة" },
+      { id: "hikma-312", theme: "الرفق بالنفس في العبادة" },
+      { id: "hikma-387", theme: "مقياس العافية الحقيقية" },
+      { id: "hikma-474", theme: "عظمة العفّة" },
+    ].filter((x) => ITEM_BY_ID.has(x.id));
+
+    // =========================================================================
+    // 4. USER PREFERENCES (Default: Clean Modern Readable Font, Tashkeel OFF for effortless reading!)
+    // =========================================================================
+    const STORE_KEY = "durar_nahj_v2";
+    let userState = {
+      theme: null,
+      tashkeel: false,        // Clean modern Arabic by default; 1-click toggle inside Aa!
+      fontStyle: "modern",    // 'modern' (crisp sans) | 'naskh' (traditional book)
+      fontSize: 20,
+      bookmarks: [],
+      notes: {},
+      readIds: [],
+      lastReadId: null,
+    };
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+      if (saved && typeof saved === "object") userState = { ...userState, ...saved };
+    } catch (_) {}
+
+    function persistState() {
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(userState)); } catch (_) {}
+    }
+
+    let activeTab = "home";
+    let activeLibSection = "hikma";
+    let libVisibleCount = 25;
+    let dailyOffset = 0;
+    let activeReaderId = null;
+    let activeReaderContextIds = null;
+    let activeHighlightTerms = [];
+    let homeSearchState = { query: "", stateObj: null, results: [], filter: "all", visible: 6 };
+    let guideSearchState = { query: "", stateObj: null, results: [], filter: "all", visible: 10 };
+    let activeCardItemId = null;
+
+    // =========================================================================
+    // 5. SMART 3-LAYER ARABIC SEMANTIC SEARCH
+    // =========================================================================
+    function smartSearch(rawQuery, forcedStateId = null) {
+      const q = (rawQuery || "").trim();
+      const normQ = normalizeAr(q);
+      const qWords = normQ.split(" ").filter((w) => w.length >= 2 && !STOP_WORDS.has(w));
+      const qStems = qWords.map(stemArWord);
+
+      let matchedStates = [];
+      if (forcedStateId) {
+        const st = LIFE_STATES.find((s) => s.id === forcedStateId);
+        if (st) matchedStates = [{ state: st, score: 100 }];
+      } else if (normQ) {
+        for (const st of LIFE_STATES) {
+          let stScore = 0;
+          for (const trig of st.triggers) {
+            const nt = normalizeAr(trig);
+            if (normQ === nt) stScore += 30;
+            else if (normQ.includes(nt) && nt.length >= 3) stScore += 16;
+            else {
+              const tStem = stemArWord(nt);
+              if (tStem.length >= 3 && qStems.includes(tStem)) stScore += 11;
+            }
+          }
+          const normTitle = normalizeAr(st.title);
+          for (const qw of qWords) if (normTitle.includes(qw)) stScore += 8;
+          if (stScore > 0) matchedStates.push({ state: st, score: stScore });
+        }
+        matchedStates.sort((a, b) => b.score - a.score);
+      }
+
+      const primaryState = matchedStates.length ? matchedStates[0].state : null;
+      const anchorBoostMap = new Map();
+      const expandedTerms = new Set(qWords);
+
+      matchedStates.slice(0, 2).forEach((ms, rank) => {
+        const weightFactor = rank === 0 ? 1 : 0.45;
+        ms.state.anchors.forEach((aid, idx) => {
+          const boost = (90 - idx * 3.5) * weightFactor;
+          anchorBoostMap.set(aid, Math.max(anchorBoostMap.get(aid) || 0, boost));
+        });
+        ms.state.classicalTerms.forEach((ct) => expandedTerms.add(normalizeAr(ct)));
+      });
+
+      const scored = [];
+      const highlightCandidates = Array.from(expandedTerms).filter((w) => w.length >= 2);
+      const numMatch = normQ.match(/(\d+)/);
+      const targetNum = numMatch ? parseInt(numMatch[1], 10) : null;
+
+      for (let i = 0; i < SEARCH_INDEX.length; i++) {
+        const idxItem = SEARCH_INDEX[i];
+        const rawItem = ITEMS[i];
+        let score = 0;
+
+        if (anchorBoostMap.has(idxItem.id)) score += anchorBoostMap.get(idxItem.id);
+
+        if (targetNum !== null && idxItem.num === targetNum) {
+          if (normQ.includes("خطب") && idxItem.type === "khutba") score += 120;
+          else if ((normQ.includes("كتاب") || normQ.includes("رسال") || normQ.includes("وصي")) && idxItem.type === "kitab") score += 120;
+          else if ((normQ.includes("حكم") || normQ.includes("قول")) && idxItem.type === "hikma") score += 120;
+          else score += 45;
+        }
+
+        if (normQ.length >= 4 && !forcedStateId) {
+          if (idxItem.plainText.includes(normQ)) score += 65;
+          if (idxItem.plainTitle.includes(normQ)) score += 50;
+        }
+
+        for (let k = 0; k < qWords.length; k++) {
+          const qw = qWords[k], qs = qStems[k];
+          if (idxItem.wordSet.has(qw)) score += 22;
+          else if (qs.length >= 3 && idxItem.stemSet.has(qs)) score += 14;
+          else if (qw.length >= 4 && idxItem.plainTitle.includes(qw)) score += 15;
+        }
+
+        if (primaryState) {
+          let semHits = 0;
+          for (const ct of primaryState.classicalTerms) {
+            const nct = normalizeAr(ct);
+            const ncs = stemArWord(nct);
+            if (idxItem.wordSet.has(nct)) { semHits++; score += 11; }
+            else if (ncs.length >= 3 && idxItem.stemSet.has(ncs)) { semHits++; score += 6; }
+          }
+          if (semHits > 0 && idxItem.type === "hikma") score += 12;
+          if (semHits > 0 && idxItem.type === "kitab") score += 4;
+        } else if (score > 0 && idxItem.type === "hikma") {
+          score += 5;
+        }
+
+        if (score >= 12) {
+          scored.push({ item: rawItem, score, isAnchor: anchorBoostMap.has(idxItem.id) });
+        }
+      }
+
+      scored.sort((a, b) => b.score - a.score || (a.item.type === "hikma" ? -1 : 1));
+      return {
+        primaryState,
+        highlightTerms: highlightCandidates.slice(0, 12),
+        results: scored,
+      };
+    }
+
+    // =========================================================================
+    // 6. FORMATTING & UTILITY HELPERS
+    // =========================================================================
+    function formatDisplayText(text) {
+      const base = userState.tashkeel ? text : stripDiacritics(text);
+      // Join standalone epub conjunction 'و ' / 'وَ ' to following Arabic word per standard Arabic orthography
+      return base.replace(/(^|[\s«(])(و[\u064E]?)\s+(?=[\u0621-\u064A])/g, "$1$2");
+    }
+
+    function escapeHtml(s) {
+      return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function highlightArabicHtml(displayText, terms) {
+      if (!terms || !terms.length) return escapeHtml(displayText);
+      const normTerms = new Set(terms.map((t) => stemArWord(normalizeAr(t))).filter((t) => t.length >= 3));
+      if (!normTerms.size) return escapeHtml(displayText);
+      return displayText.split(/(\s+)/).map((tok) => {
+        if (!tok || /^\s+$/.test(tok)) return tok;
+        const nt = normalizeAr(tok);
+        if (normTerms.has(nt) || normTerms.has(stemArWord(nt))) {
+          return `<mark class="editorial-highlight">${escapeHtml(tok)}</mark>`;
+        }
+        return escapeHtml(tok);
+      }).join("");
+    }
+
+    function makeSmartSnippet(item, terms, maxLen = 220) {
+      const clean = cleanPreviewText(item.text, item.type === "hikma");
+      if (clean.length <= maxLen) return clean;
+      if (terms && terms.length) {
+        const words = clean.split(" ");
+        const normTerms = new Set(terms.map((t) => stemArWord(normalizeAr(t))).filter((t) => t.length >= 3));
+        let hitIdx = -1;
+        for (let i = 0; i < words.length; i++) {
+          const nw = normalizeAr(words[i]);
+          if (normTerms.has(nw) || normTerms.has(stemArWord(nw))) { hitIdx = i; break; }
+        }
+        if (hitIdx > 8) {
+          const start = Math.max(0, hitIdx - 8);
+          const slice = words.slice(start, start + 30).join(" ");
+          return "…" + slice + (start + 30 < words.length ? "…" : "");
+        }
+      }
+      return clean.slice(0, maxLen).trim() + "…";
+    }
+
+    const TYPE_LABELS = {
+      hikma: "الحكمة",
+      kitab: "الكتاب",
+      khutba: "الخطبة",
+      ghareeb: "غريب الكلام",
+      intro: "مقدمة الشريف الرضي",
+    };
+
+    const toArabicDigits = (n) => String(n).replace(/\d/g, (d) => "٠١٢٣٤٥٦٧٨٩"[d]);
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => t.classList.remove("show"), 2000);
+    }
+
+    function copyItemWithCitation(item) {
+      const body = formatDisplayText(item.text);
+      const full = `«${body}»\n\n— الإمام علي بن أبي طالب (عليه السلام)\nالمصدر: ${item.ref}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(full).then(() => showToast("تم النسخ مع المصدر")).catch(() => fallbackCopy(full));
+      } else fallbackCopy(full);
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.cssText = "position:fixed;opacity:0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast("تم النسخ مع المصدر"); } catch (_) {}
+      document.body.removeChild(ta);
+    }
+
+    // =========================================================================
+    // 7. THEME & READING TYPOGRAPHY SYNC
+    // =========================================================================
+    function resolveEffectiveTheme() {
+      if (userState.theme) return userState.theme;
+      const isDarkHost = document.documentElement.classList.contains("dark") ||
+        (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches && !document.documentElement.classList.contains("light"));
+      return isDarkHost ? "night" : "paper";
+    }
+
+    function applyTheme(themeName, save = false) {
+      document.getElementById("app-shell").setAttribute("data-theme", themeName);
+      const themeHex = { paper: "#FAF7F2", sepia: "#F2E9D8", night: "#151412" }[themeName] || "#FAF7F2";
+      const metaTheme = document.getElementById("meta-theme-color");
+      if (metaTheme) metaTheme.setAttribute("content", themeHex);
+      if (save) { userState.theme = themeName; persistState(); }
+      document.querySelectorAll(".theme-mode-btn").forEach((btn) => {
+        const active = btn.dataset.setTheme === themeName;
+        btn.style.background = active ? "var(--bg-surface)" : "transparent";
+        btn.style.color = active ? "var(--ink-primary)" : "var(--ink-muted)";
+        btn.style.boxShadow = active ? "0 1px 3px rgba(0,0,0,0.08)" : "none";
+      });
+    }
+
+    function cycleTheme() {
+      const cur = document.getElementById("app-shell").getAttribute("data-theme");
+      const order = ["paper", "sepia", "night"];
+      const next = order[(order.indexOf(cur) + 1) % order.length];
+      applyTheme(next, true);
+      showToast({ paper: "النمط الورقي", sepia: "النمط الدافئ", night: "النمط الليلي" }[next]);
+    }
+
+    window.addEventListener("themechange", () => {
+      if (!userState.theme) applyTheme(resolveEffectiveTheme(), false);
+    });
+
+    function applyReadingTypography() {
+      const fontClass = userState.fontStyle === "naskh" ? "font-read-naskh" : "font-read-modern";
+      const readerEl = document.getElementById("reader-content");
+      const dailyEl = document.getElementById("daily-wisdom-text");
+      [readerEl, dailyEl].forEach((el) => {
+        if (!el) return;
+        el.classList.remove("font-read-modern", "font-read-naskh");
+        el.classList.add(fontClass);
+      });
+
+      const mBtn = document.getElementById("font-style-modern");
+      const nBtn = document.getElementById("font-style-naskh");
+      const isMod = userState.fontStyle === "modern";
+      mBtn.style.background = isMod ? "var(--bg-surface)" : "transparent";
+      mBtn.style.color = isMod ? "var(--ink-primary)" : "var(--ink-muted)";
+      nBtn.style.background = !isMod ? "var(--bg-surface)" : "transparent";
+      nBtn.style.color = !isMod ? "var(--ink-primary)" : "var(--ink-muted)";
+
+      const tBtn = document.getElementById("reader-tashkeel-toggle");
+      tBtn.textContent = userState.tashkeel ? "مُفعّل" : "مخفي";
+      tBtn.style.background = userState.tashkeel ? "var(--accent-emerald-soft)" : "var(--bg-subtle)";
+      tBtn.style.color = userState.tashkeel ? "var(--accent-emerald)" : "var(--ink-muted)";
+
+      renderDailyWisdom();
+      if (activeTab === "library") renderLibraryList();
+      if (activeTab === "saved") renderSavedView();
+      if (homeSearchState.results.length) renderHomeSearchResults();
+      if (guideSearchState.results.length) renderGuideResults();
+      if (activeReaderId) renderReaderContent();
+    }
+
+    // =========================================================================
+    // 8. DAILY WISDOM CARD
+    // =========================================================================
+    function getDailyPoolEntry() {
+      const now = new Date();
+      const dayNum = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+      const idx = ((dayNum + dailyOffset) % DAILY_POOL.length + DAILY_POOL.length) % DAILY_POOL.length;
+      return DAILY_POOL[idx];
+    }
+
+    function renderDailyWisdom() {
+      const entry = getDailyPoolEntry();
+      const item = ITEM_BY_ID.get(entry.id);
+      if (!item) return;
+
+      document.getElementById("daily-theme-label").textContent = `${entry.theme} • الحكمة ${toArabicDigits(item.num)}`;
+      const cleanTxt = cleanPreviewText(item.text, true);
+      document.getElementById("daily-wisdom-text").textContent = `«${cleanTxt}»`;
+      document.getElementById("daily-wisdom-source").textContent = `نهج البلاغة — قصار الحكم، الحكمة رقم ${toArabicDigits(item.num)} • تحقيق صبحي الصالح`;
+
+      const isSaved = userState.bookmarks.includes(item.id);
+      const saveBtn = document.getElementById("daily-save-btn");
+      saveBtn.style.color = isSaved ? "var(--accent-gold)" : "var(--ink-secondary)";
+      saveBtn.querySelector("svg").setAttribute("fill", isSaved ? "currentColor" : "none");
+    }
+
+    // =========================================================================
+    // 9. CLEAN CARD RENDERING
+    // =========================================================================
+    function buildResultCardHtml(resObj, highlightTerms) {
+      const item = resObj.item || resObj;
+      const isSaved = userState.bookmarks.includes(item.id);
+      const snippet = makeSmartSnippet(item, highlightTerms, item.type === "hikma" ? 280 : 190);
+      const highlighted = highlightArabicHtml(snippet, highlightTerms);
+      const badgeText = item.num > 0 ? `${TYPE_LABELS[item.type]} ${toArabicDigits(item.num)}` : TYPE_LABELS[item.type];
+      const fontCls = userState.fontStyle === "naskh" ? "font-read-naskh" : "font-read-modern";
+
+      return `
+        <article class="surface-card rounded-2xl p-5 transition-all space-y-3 cursor-pointer hover:opacity-95" data-open-id="${item.id}">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full" style="background: var(--bg-subtle); color: var(--ink-secondary);">${badgeText}</span>
+              ${resObj.isAnchor ? `<span class="text-[11px] font-medium px-2 py-0.5 rounded-full" style="background: var(--accent-emerald-soft); color: var(--accent-emerald);">مناسبة لحالتك</span>` : ""}
+            </div>
+            <div class="flex items-center gap-1 shrink-0">
+              <button data-copy-id="${item.id}" type="button" title="نسخ" class="w-8 h-8 rounded-full flex items-center justify-center hover:opacity-75" style="color: var(--ink-muted);">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              </button>
+              <button data-bookmark-id="${item.id}" type="button" title="حفظ" class="w-8 h-8 rounded-full flex items-center justify-center hover:opacity-75" style="color: ${isSaved ? "var(--accent-gold)" : "var(--ink-muted)"};">
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="${isSaved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              </button>
+            </div>
+          </div>
+
+          ${item.type !== "hikma" ? `<h3 class="text-[15px] font-bold leading-snug" style="color: var(--ink-primary);">${escapeHtml(formatDisplayText(item.title))}</h3>` : ""}
+
+          <p class="${fontCls} reading-prose text-[17px] sm:text-[18px]" style="color: var(--ink-primary);">${highlighted}</p>
+
+          <p class="text-[11px] pt-1" style="color: var(--ink-muted);">${escapeHtml(item.ref)}</p>
+        </article>
+      `;
+    }
+
+    function buildTypeFilterPills(containerId, results, activeFilter, onPick) {
+      const counts = { all: results.length, hikma: 0, kitab: 0, khutba: 0 };
+      results.forEach((r) => { if (counts[r.item.type] !== undefined) counts[r.item.type]++; });
+      const defs = [
+        { k: "all", label: `الكل (${toArabicDigits(counts.all)})` },
+        { k: "hikma", label: `الحكم (${toArabicDigits(counts.hikma)})` },
+        { k: "kitab", label: `الكتب (${toArabicDigits(counts.kitab)})` },
+        { k: "khutba", label: `الخطب (${toArabicDigits(counts.khutba)})` },
+      ];
+      const el = document.getElementById(containerId);
+      el.innerHTML = defs.map((d) => {
+        const active = d.k === activeFilter;
+        return `<button data-ftype="${d.k}" type="button" class="px-3 py-1 rounded-full text-xs font-semibold whitespace-nowrap transition-all" style="background: ${active ? "var(--accent-ink)" : "var(--bg-subtle)"}; color: ${active ? "var(--accent-ink-fg)" : "var(--ink-secondary)"};">${d.label}</button>`;
+      }).join("");
+      el.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => onPick(b.dataset.ftype)));
+    }
+
+    // =========================================================================
+    // 10. HOME & GUIDE SEARCH FLOWS
+    // =========================================================================
+    function runHomeSmartSearch(query, forcedStateId = null) {
+      const input = document.getElementById("home-smart-input");
+      if (forcedStateId) {
+        const st = LIFE_STATES.find((s) => s.id === forcedStateId);
+        if (st) input.value = st.title;
+      }
+      const q = input.value.trim();
+      document.getElementById("home-smart-clear").classList.toggle("hidden", !q);
+      if (!q && !forcedStateId) {
+        document.getElementById("home-smart-results-wrap").classList.add("hidden");
+        homeSearchState.results = [];
+        return;
+      }
+      const out = smartSearch(q, forcedStateId);
+      homeSearchState = { query: q, stateObj: out.primaryState, highlightTerms: out.highlightTerms, results: out.results, filter: "all", visible: 6 };
+      renderHomeSearchResults();
+    }
+
+    function renderHomeSearchResults() {
+      const wrap = document.getElementById("home-smart-results-wrap");
+      const banner = document.getElementById("home-smart-banner");
+      const list = document.getElementById("home-smart-results-list");
+      const moreWrap = document.getElementById("home-smart-more-wrap");
+      wrap.classList.remove("hidden");
+
+      const filtered = homeSearchState.filter === "all"
+        ? homeSearchState.results
+        : homeSearchState.results.filter((r) => r.item.type === homeSearchState.filter);
+
+      if (homeSearchState.stateObj) {
+        banner.innerHTML = `<p class="font-bold text-sm" style="color: var(--accent-emerald);">${escapeHtml(homeSearchState.stateObj.title)}</p><p class="text-[13px] mt-1 leading-relaxed" style="color: var(--ink-secondary);">${escapeHtml(homeSearchState.stateObj.empathy)}</p>`;
+      } else {
+        banner.innerHTML = `<p class="text-sm" style="color: var(--ink-secondary);">نتائج البحث عن: <strong style="color: var(--ink-primary);">«${escapeHtml(homeSearchState.query)}»</strong></p>`;
+      }
+
+      buildTypeFilterPills("home-result-type-filters", homeSearchState.results, homeSearchState.filter, (f) => {
+        homeSearchState.filter = f;
+        homeSearchState.visible = 6;
+        renderHomeSearchResults();
+      });
+
+      document.getElementById("home-result-count").textContent = `${toArabicDigits(filtered.length)} نتيجة`;
+
+      if (!filtered.length) {
+        list.innerHTML = `<div class="rounded-2xl p-6 text-center text-sm" style="background: var(--bg-subtle); color: var(--ink-secondary);">جرّب كتابة كلمة أبسط مثل: متعب، مهموم، مريض، رزق، صبر.</div>`;
+        moreWrap.classList.add("hidden");
+        return;
+      }
+
+      list.innerHTML = filtered.slice(0, homeSearchState.visible).map((r) => buildResultCardHtml(r, homeSearchState.highlightTerms)).join("");
+      moreWrap.classList.toggle("hidden", filtered.length <= homeSearchState.visible);
+      bindCardActionDelegation(list, filtered.map((r) => r.item.id), homeSearchState.highlightTerms);
+    }
+
+    function runGuideSearch(query, forcedStateId = null) {
+      const input = document.getElementById("guide-search-input");
+      if (forcedStateId) {
+        const st = LIFE_STATES.find((s) => s.id === forcedStateId);
+        if (st) input.value = st.title;
+      }
+      const q = input.value.trim();
+      document.getElementById("guide-search-clear").classList.toggle("hidden", !q);
+      if (!q && !forcedStateId) { resetGuideView(); return; }
+      const out = smartSearch(q, forcedStateId);
+      guideSearchState = { query: q, stateObj: out.primaryState, highlightTerms: out.highlightTerms, results: out.results, filter: "all", visible: 10 };
+      renderGuideResults();
+    }
+
+    function resetGuideView() {
+      document.getElementById("guide-search-input").value = "";
+      document.getElementById("guide-search-clear").classList.add("hidden");
+      document.getElementById("guide-active-header").classList.add("hidden");
+      document.getElementById("guide-results-container").classList.add("hidden");
+      document.getElementById("guide-results-more-wrap").classList.add("hidden");
+      document.getElementById("guide-all-states-wrap").classList.remove("hidden");
+      guideSearchState.results = [];
+    }
+
+    function renderGuideResults() {
+      document.getElementById("guide-active-header").classList.remove("hidden");
+      document.getElementById("guide-results-container").classList.remove("hidden");
+      document.getElementById("guide-all-states-wrap").classList.add("hidden");
+
+      const emp = document.getElementById("guide-empathy-box");
+      if (guideSearchState.stateObj) {
+        emp.innerHTML = `<p class="text-base font-bold" style="color: var(--accent-emerald);">${escapeHtml(guideSearchState.stateObj.title)}</p><p class="text-[13px] mt-1 leading-relaxed" style="color: var(--ink-secondary);">${escapeHtml(guideSearchState.stateObj.empathy)}</p>`;
+      } else {
+        emp.innerHTML = `<p class="text-sm font-semibold" style="color: var(--ink-primary);">نتائج البحث عن: «${escapeHtml(guideSearchState.query)}»</p>`;
+      }
+
+      const filtered = guideSearchState.filter === "all"
+        ? guideSearchState.results
+        : guideSearchState.results.filter((r) => r.item.type === guideSearchState.filter);
+
+      buildTypeFilterPills("guide-type-filters", guideSearchState.results, guideSearchState.filter, (f) => {
+        guideSearchState.filter = f;
+        guideSearchState.visible = 10;
+        renderGuideResults();
+      });
+
+      const list = document.getElementById("guide-results-container");
+      const moreWrap = document.getElementById("guide-results-more-wrap");
+      if (!filtered.length) {
+        list.innerHTML = `<div class="surface-card rounded-2xl p-8 text-center text-sm" style="color: var(--ink-secondary);">لم نعثر على نتائج مطابقة. جرّب صياغة أخرى.</div>`;
+        moreWrap.classList.add("hidden");
+        return;
+      }
+      list.innerHTML = filtered.slice(0, guideSearchState.visible).map((r) => buildResultCardHtml(r, guideSearchState.highlightTerms)).join("");
+      moreWrap.classList.toggle("hidden", filtered.length <= guideSearchState.visible);
+      bindCardActionDelegation(list, filtered.map((r) => r.item.id), guideSearchState.highlightTerms);
+    }
+
+    // =========================================================================
+    // 11. LIBRARY VIEW (ALL 810 ENTRIES)
+    // =========================================================================
+    const getSectionItems = (sec) => ITEMS.filter((it) => it.type === sec);
+
+    function renderLibraryList() {
+      document.querySelectorAll(".lib-sec-tab").forEach((btn) => {
+        const active = btn.dataset.libSec === activeLibSection;
+        btn.style.background = active ? "var(--accent-ink)" : "var(--bg-subtle)";
+        btn.style.color = active ? "var(--accent-ink-fg)" : "var(--ink-secondary)";
+      });
+
+      const baseItems = getSectionItems(activeLibSection);
+      const q = document.getElementById("library-filter-input").value.trim();
+      const normQ = normalizeAr(q);
+      const qNum = /^\d+$/.test(q) ? parseInt(q, 10) : null;
+
+      let filtered = baseItems;
+      if (qNum !== null) {
+        filtered = baseItems.filter((it) => it.num === qNum);
+      } else if (normQ) {
+        const terms = normQ.split(" ").filter((w) => w.length >= 2);
+        filtered = baseItems.filter((it) => {
+          const idx = SEARCH_INDEX[ITEM_BY_ID.get(it.id)._idx];
+          return terms.every((t) => idx.plainText.includes(t) || idx.plainTitle.includes(t));
+        });
+      }
+
+      document.getElementById("library-total-pill").textContent = `${toArabicDigits(filtered.length)} نص`;
+      document.getElementById("library-jump-num").max = baseItems.length;
+
+      const list = document.getElementById("library-items-list");
+      const moreWrap = document.getElementById("library-load-more-wrap");
+      if (!filtered.length) {
+        list.innerHTML = `<div class="surface-card rounded-2xl p-8 text-center text-sm" style="color: var(--ink-secondary);">لا توجد نتائج مطابقة.</div>`;
+        moreWrap.classList.add("hidden");
+        return;
+      }
+
+      const hlTerms = normQ ? normQ.split(" ").filter((w) => w.length >= 2) : [];
+      const fontCls = userState.fontStyle === "naskh" ? "font-read-naskh" : "font-read-modern";
+
+      list.innerHTML = filtered.slice(0, libVisibleCount).map((item) => {
+        const isRead = userState.readIds.includes(item.id);
+        const isSaved = userState.bookmarks.includes(item.id);
+        const preview = makeSmartSnippet(item, hlTerms, item.type === "hikma" ? 210 : 145);
+        return `
+          <article class="surface-card rounded-2xl p-4 sm:p-5 flex items-start gap-4 cursor-pointer transition-opacity hover:opacity-90" data-open-id="${item.id}">
+            <span class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 text-xs font-bold tabular-nums mt-0.5" style="background: ${isRead ? "var(--accent-emerald-soft)" : "var(--bg-subtle)"}; color: ${isRead ? "var(--accent-emerald)" : "var(--ink-secondary)"};">
+              ${item.num > 0 ? toArabicDigits(item.num) : "م"}
+            </span>
+            <div class="flex-1 min-w-0 space-y-1.5">
+              ${item.type !== "hikma" ? `<h3 class="text-[15px] font-bold leading-snug" style="color: var(--ink-primary);">${highlightArabicHtml(formatDisplayText(item.title), hlTerms)}</h3>` : ""}
+              <p class="${fontCls} reading-prose text-[16px] sm:text-[17px]" style="color: ${item.type === "hikma" ? "var(--ink-primary)" : "var(--ink-secondary)"};">${highlightArabicHtml(preview, hlTerms)}</p>
+              ${isSaved ? `<span class="inline-block text-[11px] font-medium" style="color: var(--accent-gold);">★ محفوظ</span>` : ""}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      moreWrap.classList.toggle("hidden", filtered.length <= libVisibleCount);
+      bindCardActionDelegation(list, filtered.map((x) => x.id), hlTerms);
+    }
+
+    // =========================================================================
+    // 12. SAVED VIEW & BOOKMARKS
+    // =========================================================================
+    function toggleBookmark(itemId) {
+      const idx = userState.bookmarks.indexOf(itemId);
+      if (idx >= 0) { userState.bookmarks.splice(idx, 1); showToast("أُزيل من المحفوظات"); }
+      else { userState.bookmarks.unshift(itemId); showToast("تم الحفظ في محفوظاتك"); }
+      persistState();
+      updateSavedBadges();
+      renderDailyWisdom();
+      if (activeTab === "saved") renderSavedView();
+      if (activeReaderId === itemId) updateReaderBookmarkIcon();
+    }
+
+    function updateSavedBadges() {
+      const n = userState.bookmarks.length;
+      ["nav-saved-badge-desktop", "nav-saved-badge-mob"].forEach((id) => {
+        const el = document.getElementById(id);
+        el.textContent = toArabicDigits(n);
+        el.classList.toggle("hidden", n === 0);
+      });
+    }
+
+    function renderSavedView() {
+      const list = document.getElementById("saved-items-list");
+      const savedIds = [...new Set([...userState.bookmarks, ...Object.keys(userState.notes)])].filter((id) => ITEM_BY_ID.has(id));
+      document.getElementById("saved-count-pill").textContent = `${toArabicDigits(savedIds.length)} محفوظات`;
+
+      if (!savedIds.length) {
+        list.innerHTML = `<div class="surface-card rounded-3xl p-10 text-center space-y-2"><p class="text-base font-bold" style="color: var(--ink-primary);">لا توجد محفوظات بعد</p><p class="text-xs sm:text-sm" style="color: var(--ink-muted);">اضغط على أيقونة الحفظ في أي حكمة أو نص لتعود إليه بسهولة.</p></div>`;
+        return;
+      }
+
+      list.innerHTML = savedIds.map((id) => {
+        const item = ITEM_BY_ID.get(id);
+        const note = userState.notes[id] || "";
+        return `
+          <div class="space-y-2">
+            ${buildResultCardHtml({ item, isAnchor: false }, [])}
+            ${note ? `<div class="rounded-xl px-4 py-3 text-xs leading-relaxed mr-3" style="background: var(--highlight-bg); color: var(--highlight-ink);"><strong>ملاحظتي:</strong> ${escapeHtml(note)}</div>` : ""}
+          </div>
+        `;
+      }).join("");
+      bindCardActionDelegation(list, savedIds, []);
+    }
+
+    // =========================================================================
+    // 13. DISTRACTION-FREE READER MODAL
+    // =========================================================================
+    function openReader(itemId, contextIds = null, hlTerms = []) {
+      const item = ITEM_BY_ID.get(itemId);
+      if (!item) return;
+
+      activeReaderId = itemId;
+      activeHighlightTerms = hlTerms || [];
+      activeReaderContextIds = (contextIds && contextIds.length) ? contextIds : getSectionItems(item.type).map((x) => x.id);
+
+      userState.lastReadId = itemId;
+      if (!userState.readIds.includes(itemId)) userState.readIds.push(itemId);
+      persistState();
+      updateProgressLabels();
+      renderContinueReadingBanner();
+
+      document.getElementById("reader-modal").classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+      document.getElementById("reader-aa-popover").classList.add("hidden");
+      document.getElementById("reader-toc-panel").classList.add("hidden");
+
+      renderReaderContent();
+      document.getElementById("reader-scroll-area").scrollTop = 0;
+    }
+
+    function closeReader() {
+      document.getElementById("reader-modal").classList.add("hidden");
+      document.body.style.overflow = "";
+      activeReaderId = null;
+    }
+
+    function updateReaderBookmarkIcon() {
+      const isSaved = userState.bookmarks.includes(activeReaderId);
+      document.getElementById("reader-bookmark-btn").style.color = isSaved ? "var(--accent-gold)" : "var(--ink-primary)";
+      document.getElementById("reader-bookmark-icon").setAttribute("fill", isSaved ? "currentColor" : "none");
+    }
+
+    function renderReaderContent() {
+      const item = ITEM_BY_ID.get(activeReaderId);
+      if (!item) return;
+
+      const kickerMap = {
+        hikma: `قصار الحكم • الحكمة ${toArabicDigits(item.num)}`,
+        kitab: `الكتب والرسائل • الكتاب ${toArabicDigits(item.num)}`,
+        khutba: `الخطب الشريفة • الخطبة ${toArabicDigits(item.num)}`,
+        ghareeb: `غريب الكلام • الفقرة ${toArabicDigits(item.num)}`,
+        intro: `مقدمة السيد الشريف الرضي`,
+      };
+      document.getElementById("reader-kicker").textContent = kickerMap[item.type] || TYPE_LABELS[item.type];
+      document.getElementById("reader-title").textContent = item.type === "hikma"
+        ? `الحكمة رقم ${toArabicDigits(item.num)}`
+        : formatDisplayText(item.title);
+
+      const contentEl = document.getElementById("reader-content");
+      contentEl.style.fontSize = `${userState.fontSize}px`;
+      document.getElementById("font-size-readout").textContent = userState.fontSize;
+
+      const tocBtn = document.getElementById("reader-toc-btn");
+      const tocLinks = document.getElementById("reader-toc-links");
+
+      if (item.sections && item.sections.length > 1) {
+        tocBtn.classList.remove("hidden");
+        tocLinks.innerHTML = "";
+        contentEl.innerHTML = item.sections.map((sec, sIdx) => {
+          if (sec.heading) {
+            const a = document.createElement("button");
+            a.type = "button";
+            a.className = "px-3 py-1 rounded-full text-xs font-medium border";
+            a.style.cssText = "background: var(--bg-surface); border-color: var(--border-soft); color: var(--ink-primary);";
+            a.textContent = formatDisplayText(sec.heading);
+            a.addEventListener("click", () => {
+              const target = document.getElementById(`sec-anchor-${sIdx}`);
+              if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+              document.getElementById("reader-toc-panel").classList.add("hidden");
+            });
+            tocLinks.appendChild(a);
+          }
+          const paras = sec.text.split(/\n\n+/).map((p) => `<p>${highlightArabicHtml(formatDisplayText(p), activeHighlightTerms)}</p>`).join("");
+          return `
+            <div id="sec-anchor-${sIdx}" class="space-y-4">
+              ${sec.heading ? `<h3 class="text-base font-bold pt-4 pb-1 border-b" style="color: var(--accent-gold); border-color: var(--border-soft);">${escapeHtml(formatDisplayText(sec.heading))}</h3>` : ""}
+              ${paras}
+            </div>
+          `;
+        }).join("");
+      } else {
+        tocBtn.classList.add("hidden");
+        const paras = item.text.split(/\n\n+/);
+        contentEl.innerHTML = paras.map((p) => `<p>${highlightArabicHtml(formatDisplayText(p), activeHighlightTerms)}</p>`).join("");
+      }
+
+      document.getElementById("reader-source-full").textContent = item.ref;
+      updateReaderBookmarkIcon();
+
+      const existingNote = userState.notes[item.id] || "";
+      document.getElementById("reader-note-input").value = existingNote;
+      document.getElementById("reader-note-box").classList.toggle("hidden", !existingNote);
+
+      const pos = activeReaderContextIds.indexOf(item.id);
+      const total = activeReaderContextIds.length;
+      const pct = total > 0 ? Math.round(((pos + 1) / total) * 100) : 100;
+      document.getElementById("reader-progress-bar").style.width = `${pct}%`;
+      document.getElementById("reader-pos-label").textContent = `${toArabicDigits(pos + 1)} من ${toArabicDigits(total)}`;
+      document.getElementById("reader-percent-label").textContent = `${toArabicDigits(pct)}%`;
+      document.getElementById("reader-prev-btn").disabled = pos <= 0;
+      document.getElementById("reader-next-btn").disabled = pos < 0 || pos >= total - 1;
+    }
+
+    // =========================================================================
+    // 14. SHAREABLE QUOTE CARD GENERATOR
+    // =========================================================================
+    function openShareCardModal(itemId) {
+      const item = ITEM_BY_ID.get(itemId);
+      if (!item) return;
+      activeCardItemId = itemId;
+      document.getElementById("card-modal").classList.remove("hidden");
+      drawShareCard(item);
+    }
+
+    function drawShareCard(item) {
+      const canvas = document.getElementById("share-canvas");
+      const ctx = canvas.getContext("2d");
+      const W = canvas.width, H = canvas.height;
+
+      const grad = ctx.createLinearGradient(0, 0, W, H);
+      grad.addColorStop(0, "#FAF7F2");
+      grad.addColorStop(1, "#F0E7D8");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.strokeStyle = "#B89347";
+      ctx.lineWidth = 2.2;
+      ctx.strokeRect(48, 48, W - 96, H - 96);
+
+      ctx.direction = "rtl";
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#1E5A47";
+      ctx.font = 'bold 28px "Noto Sans Arabic", "Segoe UI", sans-serif';
+      ctx.fillText("درر نهج البلاغة", W / 2, 140);
+
+      let quoteText = cleanPreviewText(item.text, item.type === "hikma");
+      if (quoteText.length > 320) quoteText = quoteText.slice(0, 315).trim() + "…";
+      quoteText = `« ${quoteText} »`;
+
+      const fSize = quoteText.length < 110 ? 42 : quoteText.length < 210 ? 35 : 29;
+      const lineH = Math.round(fSize * 1.78);
+      ctx.font = `500 ${fSize}px "Noto Sans Arabic", "Segoe UI", sans-serif`;
+      ctx.fillStyle = "#1D1A16";
+
+      const maxWidth = W - 180;
+      const words = quoteText.split(" ");
+      const lines = [];
+      let cur = "";
+      for (const w of words) {
+        const test = cur ? `${cur} ${w}` : w;
+        if (ctx.measureText(test).width > maxWidth && cur) { lines.push(cur); cur = w; }
+        else cur = test;
+      }
+      if (cur) lines.push(cur);
+
+      const shownLines = lines.slice(0, 10);
+      let y = Math.max(250, (H - shownLines.length * lineH) / 2 + 10);
+      for (const ln of shownLines) { ctx.fillText(ln, W / 2, y); y += lineH; }
+
+      ctx.strokeStyle = "rgba(184, 147, 71, 0.5)";
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - 80, H - 190);
+      ctx.lineTo(W / 2 + 80, H - 190);
+      ctx.stroke();
+
+      ctx.fillStyle = "#1D1A16";
+      ctx.font = 'bold 24px "Noto Sans Arabic", "Segoe UI", sans-serif';
+      ctx.fillText("الإمام علي بن أبي طالب (عليه السلام)", W / 2, H - 140);
+
+      ctx.fillStyle = "#7D7366";
+      ctx.font = '19px "Noto Sans Arabic", "Segoe UI", sans-serif';
+      ctx.fillText(item.ref, W / 2, H - 98);
+    }
+
+    // =========================================================================
+    // 15. PROGRESS, NAVIGATION & EVENT DELEGATION
+    // =========================================================================
+    function updateProgressLabels() {
+      const readSet = new Set(userState.readIds);
+      for (const sec of ["hikma", "kitab", "khutba"]) {
+        const all = getSectionItems(sec);
+        const done = all.filter((x) => readSet.has(x.id)).length;
+        const pct = all.length ? Math.round((done / all.length) * 100) : 0;
+        const txt = document.getElementById(`prog-${sec}-txt`);
+        if (txt) txt.textContent = done > 0 ? `قرأت ${toArabicDigits(pct)}%` : "";
+      }
+    }
+
+    function renderContinueReadingBanner() {
+      const wrap = document.getElementById("continue-reading-wrap");
+      if (!userState.lastReadId || !ITEM_BY_ID.has(userState.lastReadId)) { wrap.classList.add("hidden"); return; }
+      const item = ITEM_BY_ID.get(userState.lastReadId);
+      wrap.classList.remove("hidden");
+      document.getElementById("continue-reading-title").textContent = item.type === "hikma"
+        ? `الحكمة ${toArabicDigits(item.num)} — ${cleanPreviewText(item.text, true).slice(0, 60)}…`
+        : formatDisplayText(item.title);
+    }
+
+    function switchTab(tab) {
+      activeTab = tab;
+      ["home", "guide", "library", "saved"].forEach((t) => {
+        document.getElementById(`view-${t}`).classList.toggle("hidden", t !== tab);
+      });
+      document.querySelectorAll(".nav-pill").forEach((btn) => {
+        const active = btn.dataset.nav === tab;
+        btn.style.background = active ? "var(--bg-surface)" : "transparent";
+        btn.style.color = active ? "var(--ink-primary)" : "var(--ink-muted)";
+        btn.style.boxShadow = active ? "0 1px 3px rgba(0,0,0,0.07)" : "none";
+      });
+      document.querySelectorAll(".mob-nav-btn").forEach((btn) => {
+        const active = btn.dataset.nav === tab;
+        btn.style.color = active ? "var(--ink-primary)" : "var(--ink-muted)";
+        btn.style.fontWeight = active ? "700" : "500";
+      });
+      if (tab === "library") renderLibraryList();
+      if (tab === "saved") renderSavedView();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function bindCardActionDelegation(container, contextIds, hlTerms) {
+      container.querySelectorAll("[data-open-id]").forEach((el) => {
+        el.addEventListener("click", () => openReader(el.dataset.openId, contextIds, hlTerms));
+      });
+      container.querySelectorAll("[data-copy-id]").forEach((el) => {
+        el.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const item = ITEM_BY_ID.get(el.dataset.copyId);
+          if (item) copyItemWithCitation(item);
+        });
+      });
+      container.querySelectorAll("[data-bookmark-id]").forEach((el) => {
+        el.addEventListener("click", (e) => {
+          e.stopPropagation();
+          toggleBookmark(el.dataset.bookmarkId);
+          const isSaved = userState.bookmarks.includes(el.dataset.bookmarkId);
+          el.style.color = isSaved ? "var(--accent-gold)" : "var(--ink-muted)";
+          el.querySelector("svg").setAttribute("fill", isSaved ? "currentColor" : "none");
+        });
+      });
+    }
+
+    // =========================================================================
+    // 16. INITIALIZATION
+    // =========================================================================
+    function init() {
+      document.getElementById("daily-cover-img").src = COVERS.daily;
+      document.getElementById("shelf-cover-sayings").src = COVERS.sayings;
+      document.getElementById("shelf-cover-sermons").src = COVERS.sermons;
+
+      try {
+        const now = new Date();
+        document.getElementById("greeting-date").textContent = new Intl.DateTimeFormat("ar-IQ", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(now);
+      } catch (_) {}
+
+      // 6 Clean Quick Mood Chips on Home + "كل الأحوال" pill
+      const chipsWrap = document.getElementById("home-quick-chips");
+      chipsWrap.innerHTML = LIFE_STATES.slice(0, 6).map((st) => `
+        <button data-chip-state="${st.id}" type="button" class="px-3.5 py-1.5 rounded-full text-[13px] font-medium border transition-colors hover:opacity-80" style="background: var(--bg-surface); border-color: var(--border-med); color: var(--ink-primary);">
+          ${st.shortLabel}
+        </button>
+      `).join("") + `
+        <button id="chips-more-states-btn" type="button" class="px-3.5 py-1.5 rounded-full text-[13px] font-semibold transition-colors hover:opacity-80" style="background: var(--bg-subtle); color: var(--accent-gold);">
+          كل الأحوال (١٦) ‹
+        </button>
+      `;
+      chipsWrap.querySelectorAll("[data-chip-state]").forEach((b) => {
+        b.addEventListener("click", () => runHomeSmartSearch("", b.dataset.chipState));
+      });
+      document.getElementById("chips-more-states-btn").addEventListener("click", () => {
+        switchTab("guide");
+        resetGuideView();
+      });
+
+      // Render all 16 Life States cleanly inside the Guide tab
+      document.getElementById("guide-all-states-wrap").innerHTML = LIFE_STATES.map((st) => `
+        <button data-pick-state="${st.id}" type="button" class="surface-card rounded-2xl p-4 sm:p-5 text-right flex items-center justify-between gap-3 transition-opacity hover:opacity-90">
+          <div class="min-w-0 space-y-1">
+            <h3 class="text-[15px] font-bold" style="color: var(--ink-primary);">${st.title}</h3>
+            <p class="text-xs leading-relaxed" style="color: var(--ink-muted);">${st.subtitle}</p>
+          </div>
+          <svg class="w-4 h-4 shrink-0" style="color: var(--ink-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+      `).join("");
+
+      document.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-pick-state]");
+        if (btn) { switchTab("guide"); runGuideSearch("", btn.dataset.pickState); }
+      });
+
+      // Nav & Section triggers
+      document.querySelectorAll("[data-nav]").forEach((btn) => btn.addEventListener("click", () => switchTab(btn.dataset.nav)));
+      document.getElementById("brand-home-btn").addEventListener("click", () => switchTab("home"));
+      document.getElementById("shelf-view-all-btn").addEventListener("click", () => switchTab("library"));
+      document.querySelectorAll("[data-open-section]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeLibSection = btn.dataset.openSection;
+          libVisibleCount = 25;
+          document.getElementById("library-filter-input").value = "";
+          switchTab("library");
+        });
+      });
+      document.getElementById("continue-reading-wrap").addEventListener("click", () => {
+        if (userState.lastReadId) openReader(userState.lastReadId);
+      });
+
+      // Daily card actions
+      document.getElementById("daily-refresh-btn").addEventListener("click", () => { dailyOffset += 1; renderDailyWisdom(); });
+      document.getElementById("daily-copy-btn").addEventListener("click", () => {
+        const item = ITEM_BY_ID.get(getDailyPoolEntry().id);
+        if (item) copyItemWithCitation(item);
+      });
+      document.getElementById("daily-save-btn").addEventListener("click", () => toggleBookmark(getDailyPoolEntry().id));
+      document.getElementById("daily-open-btn").addEventListener("click", () => openReader(getDailyPoolEntry().id, DAILY_POOL.map((x) => x.id)));
+      document.getElementById("daily-card-img-btn").addEventListener("click", () => openShareCardModal(getDailyPoolEntry().id));
+
+      // Home smart search
+      let homeDebounce;
+      document.getElementById("home-smart-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        runHomeSmartSearch(document.getElementById("home-smart-input").value);
+      });
+      document.getElementById("home-smart-input").addEventListener("input", (e) => {
+        clearTimeout(homeDebounce);
+        document.getElementById("home-smart-clear").classList.toggle("hidden", !e.target.value.trim());
+        homeDebounce = setTimeout(() => runHomeSmartSearch(e.target.value), 220);
+      });
+      document.getElementById("home-smart-clear").addEventListener("click", () => {
+        document.getElementById("home-smart-input").value = "";
+        runHomeSmartSearch("");
+      });
+      document.getElementById("home-smart-more-btn").addEventListener("click", () => { homeSearchState.visible += 8; renderHomeSearchResults(); });
+
+      // Guide search
+      document.getElementById("guide-search-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        runGuideSearch(document.getElementById("guide-search-input").value);
+      });
+      document.getElementById("guide-search-clear").addEventListener("click", resetGuideView);
+      document.getElementById("guide-reset-btn").addEventListener("click", resetGuideView);
+      document.getElementById("guide-results-more-btn").addEventListener("click", () => { guideSearchState.visible += 10; renderGuideResults(); });
+
+      // Header theme button
+      document.getElementById("header-theme-btn").addEventListener("click", cycleTheme);
+
+      // Library controls
+      document.querySelectorAll(".lib-sec-tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeLibSection = btn.dataset.libSec;
+          libVisibleCount = 25;
+          document.getElementById("library-filter-input").value = "";
+          document.getElementById("library-jump-num").value = "";
+          renderLibraryList();
+        });
+      });
+      let libDebounce;
+      document.getElementById("library-filter-input").addEventListener("input", () => {
+        clearTimeout(libDebounce);
+        libVisibleCount = 25;
+        libDebounce = setTimeout(renderLibraryList, 180);
+      });
+      document.getElementById("library-jump-btn").addEventListener("click", () => {
+        const n = parseInt(document.getElementById("library-jump-num").value, 10);
+        if (!n) return;
+        const found = getSectionItems(activeLibSection).find((it) => it.num === n);
+        if (found) openReader(found.id);
+        else showToast("الرقم غير موجود في هذا الباب");
+      });
+      document.getElementById("library-load-more-btn").addEventListener("click", () => { libVisibleCount += 35; renderLibraryList(); });
+
+      // Reader controls
+      document.getElementById("reader-close-btn").addEventListener("click", closeReader);
+      document.getElementById("reader-aa-btn").addEventListener("click", (e) => {
+        e.stopPropagation();
+        document.getElementById("reader-aa-popover").classList.toggle("hidden");
+      });
+      document.getElementById("reader-toc-btn").addEventListener("click", () => document.getElementById("reader-toc-panel").classList.toggle("hidden"));
+      document.getElementById("font-inc-btn").addEventListener("click", () => { userState.fontSize = Math.min(30, userState.fontSize + 2); persistState(); renderReaderContent(); });
+      document.getElementById("font-dec-btn").addEventListener("click", () => { userState.fontSize = Math.max(16, userState.fontSize - 2); persistState(); renderReaderContent(); });
+      document.getElementById("font-style-modern").addEventListener("click", () => { userState.fontStyle = "modern"; persistState(); applyReadingTypography(); });
+      document.getElementById("font-style-naskh").addEventListener("click", () => { userState.fontStyle = "naskh"; persistState(); applyReadingTypography(); });
+      document.getElementById("reader-tashkeel-toggle").addEventListener("click", () => { userState.tashkeel = !userState.tashkeel; persistState(); applyReadingTypography(); });
+      document.getElementById("reader-copy-btn").addEventListener("click", () => { const it = ITEM_BY_ID.get(activeReaderId); if (it) copyItemWithCitation(it); });
+      document.getElementById("reader-bookmark-btn").addEventListener("click", () => { if (activeReaderId) toggleBookmark(activeReaderId); });
+      document.getElementById("reader-share-card-btn").addEventListener("click", () => { if (activeReaderId) openShareCardModal(activeReaderId); });
+      document.getElementById("reader-note-toggle-btn").addEventListener("click", () => {
+        const box = document.getElementById("reader-note-box");
+        box.classList.toggle("hidden");
+        if (!box.classList.contains("hidden")) document.getElementById("reader-note-input").focus();
+      });
+      document.getElementById("reader-note-save-btn").addEventListener("click", () => {
+        if (!activeReaderId) return;
+        const val = document.getElementById("reader-note-input").value.trim();
+        if (val) userState.notes[activeReaderId] = val; else delete userState.notes[activeReaderId];
+        persistState();
+        showToast("تم حفظ الملاحظة");
+      });
+      document.getElementById("reader-prev-btn").addEventListener("click", () => {
+        const pos = activeReaderContextIds.indexOf(activeReaderId);
+        if (pos > 0) openReader(activeReaderContextIds[pos - 1], activeReaderContextIds, activeHighlightTerms);
+      });
+      document.getElementById("reader-next-btn").addEventListener("click", () => {
+        const pos = activeReaderContextIds.indexOf(activeReaderId);
+        if (pos >= 0 && pos < activeReaderContextIds.length - 1) openReader(activeReaderContextIds[pos + 1], activeReaderContextIds, activeHighlightTerms);
+      });
+      document.querySelectorAll(".theme-mode-btn").forEach((btn) => btn.addEventListener("click", () => applyTheme(btn.dataset.setTheme, true)));
+
+      // Share card modal
+      document.getElementById("card-modal-close").addEventListener("click", () => document.getElementById("card-modal").classList.add("hidden"));
+      document.getElementById("card-modal").addEventListener("click", (e) => { if (e.target.id === "card-modal") document.getElementById("card-modal").classList.add("hidden"); });
+      document.getElementById("card-download-btn").addEventListener("click", () => {
+        const a = document.createElement("a");
+        a.download = `durar-nahj-${activeCardItemId || "wisdom"}.png`;
+        a.href = document.getElementById("share-canvas").toDataURL("image/png");
+        a.click();
+        showToast("تم حفظ البطاقة");
+      });
+      document.getElementById("card-copy-text-btn").addEventListener("click", () => { const it = ITEM_BY_ID.get(activeCardItemId); if (it) copyItemWithCitation(it); });
+
+      document.addEventListener("click", (e) => {
+        const pop = document.getElementById("reader-aa-popover");
+        if (!pop.classList.contains("hidden") && !e.target.closest("#reader-aa-popover") && !e.target.closest("#reader-aa-btn")) pop.classList.add("hidden");
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          if (!document.getElementById("card-modal").classList.contains("hidden")) document.getElementById("card-modal").classList.add("hidden");
+          else if (activeReaderId) closeReader();
+        }
+      });
+
+      // PWA Installation & Offline Service Worker
+      const pwaBtn = document.getElementById("pwa-install-btn");
+      const pwaModal = document.getElementById("pwa-modal");
+      let deferredInstallPrompt = null;
+      const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+      const isHttpOrigin = location.protocol === "https:" || location.protocol === "http:";
+
+      if (isHttpOrigin && "serviceWorker" in navigator) {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      }
+
+      if (!isStandalone && isHttpOrigin) {
+        // Show clean install pill on iOS Safari / mobile browsers immediately, or when beforeinstallprompt fires
+        const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+        if (isMobile) pwaBtn.classList.remove("hidden");
+
+        window.addEventListener("beforeinstallprompt", (e) => {
+          e.preventDefault();
+          deferredInstallPrompt = e;
+          pwaBtn.classList.remove("hidden");
+        });
+
+        window.addEventListener("appinstalled", () => {
+          deferredInstallPrompt = null;
+          pwaBtn.classList.add("hidden");
+          showToast("تم تثبيت «درر نهج البلاغة» على جهازك");
+        });
+      }
+
+      pwaBtn.addEventListener("click", async () => {
+        if (deferredInstallPrompt) {
+          deferredInstallPrompt.prompt();
+          try { await deferredInstallPrompt.userChoice; } catch (_) {}
+          deferredInstallPrompt = null;
+        } else {
+          pwaModal.classList.remove("hidden");
+        }
+      });
+      ["pwa-modal-close", "pwa-modal-ok"].forEach((id) => {
+        document.getElementById(id).addEventListener("click", () => pwaModal.classList.add("hidden"));
+      });
+      pwaModal.addEventListener("click", (e) => {
+        if (e.target.id === "pwa-modal") pwaModal.classList.add("hidden");
+      });
+
+      applyTheme(resolveEffectiveTheme(), false);
+      updateSavedBadges();
+      updateProgressLabels();
+      renderContinueReadingBanner();
+      applyReadingTypography();
+      switchTab("home");
+    }
+
+    init();
+  })();
+  </script>
+</body>
+</html>
